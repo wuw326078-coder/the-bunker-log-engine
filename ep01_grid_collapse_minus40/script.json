@@ -1,0 +1,235 @@
+{
+  "episode_id": "ep01_grid_collapse_minus40",
+  "series_title": "The Bunker Log",
+  "title": "How People Would Survive 30 Days Without Electricity at -40°C",
+  "voice": "en-US-ChristopherNeural",
+  "voice_rate": "-4%",
+  "voice_pitch": "-3Hz",
+  "chapters": [
+    {"id": 1, "name": "Day 1: The Night the Grid Died"},
+    {"id": 2, "name": "Day 2: The 6-Hour Plumbing Trap"},
+    {"id": 3, "name": "Day 5: Crossing the Whiteout Alive"},
+    {"id": 4, "name": "Day 9: The Invisible Killer Indoors"},
+    {"id": 5, "name": "Day 14: Why Eating Snow Kills Faster"},
+    {"id": 6, "name": "Day 21: The Knock at Midnight"},
+    {"id": 7, "name": "Day 30: The Survivors' Rule"}
+  ],
+  "scenes": [
+    {
+      "id": 1, "chapter": 1, "scene": "scene_01.jpg",
+      "stamp_top": "NOV 14, DAY 01", "stamp_sub": "NORTHERN PRAIRIE  •  -12°C",
+      "env": "outdoor_wind", "fx": "snow_light", "sfx": "power_down",
+      "text": "It is November fourteenth, seven forty-two in the evening. Across three hundred miles of northern prairie, the sky flashes a sickening electric green. One second later, every furnace, every streetlamp, and every refrigerator on the grid goes dead at once."
+    },
+    {
+      "id": 2, "chapter": 1, "scene": "scene_02.jpg",
+      "stamp_top": "NOV 14, DAY 01", "stamp_sub": "04 HOURS WITHOUT POWER",
+      "env": "indoor_cold", "fx": "none", "sfx": "heartbeat_low",
+      "text": "The strangest part of a winter blackout isn't the darkness. It is the silence. You never realize how loud modern civilization is until the hum of electricity vanishes—and all that's left is an arctic wind pressing against your glass."
+    },
+    {
+      "id": 3, "chapter": 1, "scene": "scene_03.jpg",
+      "stamp_top": "NOV 14, DAY 01", "stamp_sub": "CELL TOWERS OFFLINE",
+      "env": "indoor_cold", "fx": "none", "sfx": "static_dead",
+      "text": "For the first four hours, almost everyone makes the same fatal assumption. They check their phones, watch the last signal bar disappear as backup tower batteries freeze, pull on an extra sweater, and wait for the utility crews to fix it by morning."
+    },
+    {
+      "id": 4, "chapter": 1, "scene": "scene_04.jpg",
+      "stamp_top": "NOV 15, DAY 01", "stamp_sub": "DAWN  •  -21°C OUTSIDE",
+      "env": "outdoor_wind", "fx": "snow_heavy", "sfx": "wind_gust",
+      "text": "By sunrise, nobody is coming. Freezing rain has coated high-voltage transmission towers in four inches of solid ice, snapping steel pylons like dry twigs. The temperature has already dropped to minus twenty-one—and the real storm hasn't even arrived."
+    },
+    {
+      "id": 5, "chapter": 1, "scene": "scene_05.jpg",
+      "stamp_top": "NOV 15, DAY 01", "stamp_sub": "THE 1880 LESSON",
+      "env": "indoor_cold", "fx": "none", "sfx": "creak",
+      "text": "In eighteen eighty, frontier families survived winters like this because their houses were built for it. Modern homes are not. Without electricity, your walls are paper, your furnace is a block of dead iron, and the countdown to minus forty has already begun."
+    },
+    {
+      "id": 6, "chapter": 2, "scene": "scene_06.jpg",
+      "stamp_top": "NOV 15, DAY 02", "stamp_sub": "THE 6-HOUR PLUMBING TRAP",
+      "env": "indoor_cold", "fx": "none", "sfx": "pipe_crack",
+      "text": "Day two brings the first silent emergency—and most people miss it by six hours. Municipal water pumps rely on electric pressure. The moment backup diesel runs dry, your faucets die. Worse, the water trapped inside your walls begins to freeze and expand."
+    },
+    {
+      "id": 7, "chapter": 2, "scene": "scene_07.jpg",
+      "stamp_top": "NOV 15, DAY 02", "stamp_sub": "WATER SECURED: 180 LITERS",
+      "env": "indoor_cold", "fx": "none", "sfx": "water_pour",
+      "text": "A prepared survivor doesn't wait. While gravity still pushes water down from town water towers, you fill every bathtub, stockpot, and sealed jug you own—then shut off the main intake valve and open every tap to drain the pipes dry before copper splits like shrapnel."
+    },
+    {
+      "id": 8, "chapter": 2, "scene": "scene_08.jpg",
+      "stamp_top": "NOV 16, DAY 02", "stamp_sub": "INDOOR TEMP: +2°C",
+      "env": "indoor_cold", "fx": "none", "sfx": "creak",
+      "text": "Next comes the mistake that drains half your survival margin: trying to heat an entire house. At minus twenty-five degrees, an unheated two-story home loses warmth faster than any emergency fire can replace it. Every empty bedroom becomes a giant refrigerator stealing your heat."
+    },
+    {
+      "id": 9, "chapter": 2, "scene": "scene_09.jpg",
+      "stamp_top": "NOV 16, DAY 02", "stamp_sub": "MICRO-SHELTER PROTOCOL",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "whoosh_soft",
+      "text": "So you abandon ninety percent of the house. Pick the smallest interior room—ideally a basement room or central den with only one window. Nail heavy blankets over doorways, stuff towels beneath sills, and pitch a camping tent right over your mattress."
+    },
+    {
+      "id": 10, "chapter": 2, "scene": "scene_10.jpg",
+      "stamp_top": "NOV 16, DAY 02", "stamp_sub": "THERMAL LAYER PHYSICS",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "fire_crackle",
+      "text": "Inside a small tent-within-a-room, your own body radiates roughly one hundred watts of heat. Trapped inside a tiny pocket of dead air wrapped in wool blankets, that micro-shelter can stay twenty-five degrees warmer than the frozen hallways just ten feet away."
+    },
+    {
+      "id": 11, "chapter": 3, "scene": "scene_11.jpg",
+      "stamp_top": "NOV 18, DAY 05", "stamp_sub": "BLIZZARD WARNING  •  -34°C",
+      "env": "outdoor_blizzard", "fx": "snow_heavy", "sfx": "wind_howl",
+      "text": "By Day five, the arctic front slams into the valley. Wind speeds climb past sixty miles per hour, turning loose snow into a blinding horizontal wall. Outside, exposed skin begins to freeze in less than four minutes."
+    },
+    {
+      "id": 12, "chapter": 3, "scene": "scene_12.jpg",
+      "stamp_top": "NOV 18, DAY 05", "stamp_sub": "VISIBILITY: 4 FEET",
+      "env": "outdoor_blizzard", "fx": "snow_heavy", "sfx": "wind_gust",
+      "text": "During the great blizzards of the eighteen eighties, grown men froze to death just thirty yards from their own front doors. In a true whiteout, sky and snow merge into solid white. Your brain loses all sense of direction, and you walk in circles until exhaustion drops you."
+    },
+    {
+      "id": 13, "chapter": 3, "scene": "scene_13.jpg",
+      "stamp_top": "NOV 18, DAY 05", "stamp_sub": "THE LIFELINE ROPE",
+      "env": "outdoor_blizzard", "fx": "snow_heavy", "sfx": "footsteps_snow",
+      "text": "To fetch firewood or reach an underground storage bunker, you steal the oldest trick on the prairie: a heavy lifeline rope tied tightly from the porch rail to the shed and cellar hatch, knotted every five feet so gloved hands can count the distance home in zero visibility."
+    },
+    {
+      "id": 14, "chapter": 3, "scene": "scene_14.jpg",
+      "stamp_top": "NOV 19, DAY 05", "stamp_sub": "THE SWEAT DEATH TRAP",
+      "env": "outdoor_blizzard", "fx": "snow_heavy", "sfx": "chop_wood",
+      "text": "And there is one rule every winter survivor repeats like a prayer: if you sweat, you freeze. Chopping wood in a heavy parka drenches your base layer in moisture. The second you stop moving, wet cotton conducts heat away from your body twenty-five times faster than dry air."
+    },
+    {
+      "id": 15, "chapter": 3, "scene": "scene_15.jpg",
+      "stamp_top": "NOV 19, DAY 05", "stamp_sub": "THREE-LAYER SURVIVAL RULE",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "fire_crackle",
+      "text": "Survivors dress deliberately cold before working outside—wool or synthetic layers next to skin, never cotton, shedding coats before sweat starts, and sealing out wind with an outer shell. Keeping your core dry matters more than owning the thickest coat on earth."
+    },
+    {
+      "id": 16, "chapter": 4, "scene": "scene_16.jpg",
+      "stamp_top": "NOV 22, DAY 09", "stamp_sub": "TEMP PLUNGES TO -39°C",
+      "env": "indoor_cold", "fx": "none", "sfx": "heartbeat_low",
+      "text": "Week two is when most fatalities actually occur—and strangely, many victims don't freeze to death. As indoor air dips below freezing, desperate families haul charcoal grills, camp stoves, or portable gas generators inside their garages and living rooms."
+    },
+    {
+      "id": 17, "chapter": 4, "scene": "scene_17.jpg",
+      "stamp_top": "NOV 22, DAY 09", "stamp_sub": "CARBON MONOXIDE ALERT",
+      "env": "indoor_cold", "fx": "alarm_red", "sfx": "siren_distant",
+      "text": "That single mistake turns a tightly sealed shelter into a gas chamber. Carbon monoxide is completely odorless and invisible. It binds to your blood two hundred times stronger than oxygen. First comes a dull headache, then drowsiness—and nobody wakes up."
+    },
+    {
+      "id": 18, "chapter": 4, "scene": "scene_18.jpg",
+      "stamp_top": "NOV 23, DAY 09", "stamp_sub": "VENTED HEAT ARCHITECTURE",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "fire_crackle",
+      "text": "Safe winter heat obeys strict physics. Only a properly chimnied wood stove or dedicated outdoor-vented heater belongs inside a living space—and even then, you crack one tiny cold-air intake vent and keep a battery carbon-monoxide detector mounted at breathing height."
+    },
+    {
+      "id": 19, "chapter": 4, "scene": "scene_19.jpg",
+      "stamp_top": "NOV 23, DAY 09", "stamp_sub": "BURNING GREEN WOOD DANGER",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "creak",
+      "text": "And what you burn matters just as much. Freshly cut wet timber hisses away half its energy boiling off sap—coating your stovepipe in flammable black creosote. One chimney fire in a blizzard leaves you standing in minus-forty wind with nothing left but ash."
+    },
+    {
+      "id": 20, "chapter": 4, "scene": "scene_20.jpg",
+      "stamp_top": "NOV 23, DAY 09", "stamp_sub": "THERMAL MASS BATTERY",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "fire_crackle",
+      "text": "Before going to sleep, you bank the embers under a layer of ash and heat dense river stones or firebricks beside the stove. Wrapped in heavy wool towels and slid to the foot of your sleeping bag, those silent stone batteries radiate steady warmth until morning."
+    },
+    {
+      "id": 21, "chapter": 5, "scene": "scene_21.jpg",
+      "stamp_top": "NOV 27, DAY 14", "stamp_sub": "PEAK FREEZE  •  -42°C",
+      "env": "outdoor_blizzard", "fx": "snow_heavy", "sfx": "wind_howl",
+      "text": "Day fourteen. The thermometer bottoms out at minus forty-two degrees. Car batteries are dead bricks, motor oil has turned to cold molasses, and every supermarket within twenty miles was stripped to bare metal shelves eleven days ago."
+    },
+    {
+      "id": 22, "chapter": 5, "scene": "scene_22.jpg",
+      "stamp_top": "NOV 27, DAY 14", "stamp_sub": "THE SNOW HYDRATION MYTH",
+      "env": "outdoor_blizzard", "fx": "snow_light", "sfx": "wind_gust",
+      "text": "When stored water runs low, thousands make another deadly mistake: eating handfuls of raw snow. Turning ice into body-temperature water inside your stomach burns massive internal heat—triggering hypothermia while delivering almost no real hydration."
+    },
+    {
+      "id": 23, "chapter": 5, "scene": "scene_23.jpg",
+      "stamp_top": "NOV 27, DAY 14", "stamp_sub": "PROPER MELTING PROTOCOL",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "water_pour",
+      "text": "Even melting snow takes skill. Drop dry snow into a dry pot over flame and you will scorch the metal while the snow vaporizes into steam. Always start with one inch of liquid water at the bottom, add clean dense snow slowly, and bring every batch to a rolling boil."
+    },
+    {
+      "id": 24, "chapter": 5, "scene": "scene_24.jpg",
+      "stamp_top": "NOV 28, DAY 14", "stamp_sub": "4,500 CALORIES PER DAY",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "fire_crackle",
+      "text": "In extreme cold, food isn't comfort—food is literal furnace fuel. Just shivering and maintaining core temperature burns up to four thousand five hundred calories a day. Plain rice and crackers aren't enough. Your body screams for dense fats: peanut butter, olive oil, salted pork, oats, and beans."
+    },
+    {
+      "id": 25, "chapter": 5, "scene": "scene_25.jpg",
+      "stamp_top": "NOV 28, DAY 14", "stamp_sub": "UNDERGROUND EARTH SHIELD",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "creak",
+      "text": "This is why underground root cellars and earth-sheltered bunkers outlast every wooden cabin on the surface. Six feet beneath the frost line, soil holds a natural thermal steady state around plus four degrees—protecting water, canned food, and medicine from bursting solid even in a minus-forty apocalypse."
+    },
+    {
+      "id": 26, "chapter": 6, "scene": "scene_26.jpg",
+      "stamp_top": "DEC 04, DAY 21", "stamp_sub": "NIGHT 21  •  -37°C",
+      "env": "outdoor_wind", "fx": "snow_light", "sfx": "tree_crack",
+      "text": "By Week three, the cold stops being your only enemy. Outside in the freezing dark, frozen tree sap expands so violently that oak trunks split open with thunderous cracks—sounding exactly like rifle shots echoing across an empty neighborhood."
+    },
+    {
+      "id": 27, "chapter": 6, "scene": "scene_27.jpg",
+      "stamp_top": "DEC 04, DAY 21", "stamp_sub": "PSYCHOLOGICAL DRIFT",
+      "env": "indoor_cold", "fx": "none", "sfx": "heartbeat_low",
+      "text": "Inside, cabin fever settles in like rust. Three weeks of gray twilight, dim kerosene flicker, and icy silence erode human judgment. Historical winter diaries prove that survival depends on strict daily routines—melting water, checking seals, cataloging rations, and keeping your mind anchored."
+    },
+    {
+      "id": 28, "chapter": 6, "scene": "scene_28.jpg",
+      "stamp_top": "DEC 04, DAY 21", "stamp_sub": "LIGHT & SMOKE DISCIPLINE",
+      "env": "outdoor_wind", "fx": "snow_light", "sfx": "wind_gust",
+      "text": "And in a long blackout, visibility becomes dangerous. A single glowing window or a column of thick daytime smoke acts like a lighthouse visible for three miles across flat snow—announcing to every desperate stranger that you still have heat, fuel, and food."
+    },
+    {
+      "id": 29, "chapter": 6, "scene": "scene_29.jpg",
+      "stamp_top": "DEC 04, DAY 21", "stamp_sub": "01:17 AM  •  FOOTSTEPS",
+      "env": "outdoor_wind", "fx": "snow_light", "sfx": "footsteps_snow",
+      "text": "So experienced survivors hang blackout blankets behind every pane and run hot, dry, smokeless fires mostly after midnight. You think you are invisible—until one seventeen in the morning on Day twenty-one, when crisp footsteps crunch slowly across your porch snow."
+    },
+    {
+      "id": 30, "chapter": 6, "scene": "scene_30.jpg",
+      "stamp_top": "DEC 04, DAY 21", "stamp_sub": "THE KNOCK AT MIDNIGHT",
+      "env": "indoor_cold", "fx": "alarm_red", "sfx": "door_knock",
+      "text": "Three heavy knocks shake the steel bunker hatch. A trembling voice calls out through the frost, begging for water and a warm corner. Your heartbeat hammers in your ears. One reckless decision can cost you everything you built—yet total isolation has its own cost too."
+    },
+    {
+      "id": 31, "chapter": 6, "scene": "scene_31.jpg",
+      "stamp_top": "DEC 04, DAY 21", "stamp_sub": "CONTROLLED PERIMETER",
+      "env": "indoor_cold", "fx": "none", "sfx": "creak",
+      "text": "Never swing your main door wide open into the dark. Smart survivors speak through the reinforced vent, assess whether it is a freezing neighbor or a scouting group, and pass sealed emergency rations or hot water through an outer drop box—helping without surrendering the interior sanctuary."
+    },
+    {
+      "id": 32, "chapter": 7, "scene": "scene_32.jpg",
+      "stamp_top": "DEC 09, DAY 26", "stamp_sub": "THE CANDLEMAS RULE",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "fire_crackle",
+      "text": "Day twenty-six brings the psychological trap that broke pioneers for centuries: the false thaw. The wind softens for twelve hours, tempting people to burn their last logs and eat full meals—before one final arctic snap slams temperatures straight back down."
+    },
+    {
+      "id": 33, "chapter": 7, "scene": "scene_33.jpg",
+      "stamp_top": "DEC 09, DAY 26", "stamp_sub": "HALF YOUR WOOD, HALF YOUR FOOD",
+      "env": "indoor_warm", "fx": "firelight", "sfx": "creak",
+      "text": "Frontier homesteaders lived by an unforgiving mid-winter proverb: half your wood and half your food must still remain when you think the worst is over. Never celebrate survival until the grid actually holds steady for forty-eight uninterrupted hours."
+    },
+    {
+      "id": 34, "chapter": 7, "scene": "scene_34.jpg",
+      "stamp_top": "DEC 13, DAY 30", "stamp_sub": "FIRST THAW  •  -14°C",
+      "env": "outdoor_wind", "fx": "snow_light", "sfx": "wind_gust",
+      "text": "Then, on the morning of Day thirty, the steel-gray cloud deck finally fractures. Pale golden sunlight hits the drifted rooftops. Far off on the southern horizon, the distant thump of utility helicopters echoes over broken transmission lines as emergency crews begin restoring power."
+    },
+    {
+      "id": 35, "chapter": 7, "scene": "scene_35.jpg",
+      "stamp_top": "DEC 13, DAY 30", "stamp_sub": "SURVIVAL ARCHIVE CLOSED",
+      "env": "outdoor_wind", "fx": "snow_light", "sfx": "whoosh_soft",
+      "text": "You push open the frosted steel hatch and step back into a transformed world. You didn't survive thirty days at minus forty because you were the strongest person in town. You survived because you respected physics, built your shelter before the storm, and never let panic make your decisions."
+    },
+    {
+      "id": 36, "chapter": 7, "scene": "scene_36.jpg",
+      "stamp_top": "THE BUNKER LOG", "stamp_sub": "NEXT ARCHIVE: +50°C HEATWAVE",
+      "env": "outdoor_wind", "fx": "none", "sfx": "heartbeat_low",
+      "text": "Now ask yourself honestly: if your power died tonight at minus forty, how many days would your house actually last? Tell me your number in the comments—and subscribe to The Bunker Log before we break down how to survive a thirty-day blackout at fifty degrees Celsius."
+    }
+  ]
+}

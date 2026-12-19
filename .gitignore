@@ -1,0 +1,9 @@
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.png
+.env
+__pycache__/
+.DS_Store
+whatsapp_leads_*.md
