@@ -1,0 +1,436 @@
+{
+  "title": "How You Would Survive 30 Days Without Power at 50°C",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-2%",
+  "pitch": "-2Hz",
+  "chapters": [
+    {"start_shot": 1,  "title": "Day 1: When the Heat Dome Breaks the Grid"},
+    {"start_shot": 8,  "title": "Day 2: Wet-Bulb Physics & Moving Underground"},
+    {"start_shot": 15, "title": "Day 5: Going Nocturnal & Hidden Water Reserves"},
+    {"start_shot": 22, "title": "Day 11: Spoiled Food, Solar Cooking & Wildfire Glow"},
+    {"start_shot": 28, "title": "Day 16: Desperate Water & The Generator Ambush"},
+    {"start_shot": 36, "title": "Day 22-30: The Red Dust Wall & The Storm Break"}
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "stamp_top": "JUL 19, DAY 01",
+      "stamp_sub": "DAKOTA PRAIRIE  •  +46°C",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "It is July nineteenth. For six straight days, a stagnant high-pressure dome has sat pinned over the plains. The grass is the color of dry straw, the horizon shimmers like melted glass, and even the crows have stopped calling."
+    },
+    {
+      "id": 2,
+      "stamp_top": "JUL 19, 2:14 PM",
+      "stamp_sub": "COUNTY LINE  •  GRID OVERLOAD",
+      "env": "wind_light",
+      "sfx": "elec_03",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "Every air conditioner across four states is screaming at maximum load. Out along the county road, heavy black transmission lines sag ten feet lower from thermal expansion—until the pole transformer spits a cloud of gray smoke and snaps."
+    },
+    {
+      "id": 3,
+      "stamp_top": "JUL 19, 2:18 PM",
+      "stamp_sub": "LIVING ROOM  •  POWER OUT",
+      "env": "indoor_cold",
+      "sfx": "elec_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Inside your living room, the ceiling fan coasts to a lazy stop. The wall air conditioner exhales one last warm breath of dust and goes dead. In winter you can always put on another coat. At fifty degrees Celsius, there is nothing left to take off."
+    },
+    {
+      "id": 4,
+      "stamp_top": "JUL 19, 2:45 PM",
+      "stamp_sub": "KITCHEN  •  +38°C INDOORS",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "You crack the refrigerator door and feel cool mist spill across your ankles—the last cold air you will touch for a month. You close it fast. Every time you open that seal, you shave hours off whatever food is left."
+    },
+    {
+      "id": 5,
+      "stamp_top": "JUL 19, 4:00 PM",
+      "stamp_sub": "FRONT PORCH  •  +50°C",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "On the porch post, the outdoor thermometer hits the top of its glass tube and stops moving. Fifty degrees Celsius in the shade. Touch the metal mailbox right now and it leaves a blister in two seconds."
+    },
+    {
+      "id": 6,
+      "stamp_top": "JUL 19, 8:40 PM",
+      "stamp_sub": "DARK HORIZON  •  NO RELIEF",
+      "env": "quiet_night",
+      "sfx": "elec_02",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "At dusk you step onto the porch with a battery radio. Miles across the valley, the town has vanished into total darkness—no streetlights, no red glow on the cell tower, only static and a sky still radiating thirty-eight degrees after sunset."
+    },
+    {
+      "id": 7,
+      "stamp_top": "JUL 20, DAY 02",
+      "stamp_sub": "THERMAL CUTAWAY",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "Look at your wooden farmhouse in cross-section. Under blazing afternoon sun, the attic climbs past sixty-five degrees and turns the upstairs bedrooms into a slow cooker. Only one place stays survivable: six feet underground behind stone cellar walls."
+    },
+    {
+      "id": 8,
+      "stamp_top": "JUL 20, 9:15 AM",
+      "stamp_sub": "WATER PRESSURE FAILING",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Before you move downstairs, you race to the bathroom. Municipal water towers depend on electric booster pumps—and the tower is draining fast. You twist the tap and catch every sputtering rusty drop in your clawfoot tub and every pot you own."
+    },
+    {
+      "id": 9,
+      "stamp_top": "JUL 20, 1:30 PM",
+      "stamp_sub": "THE WET-BULB LIMIT",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Here is the physics that kills healthy adults in six hours. Humans survive heat solely by evaporating sweat. Once air temperature and humidity cross the wet-bulb threshold, sweat sits wet on your skin without cooling you—and your internal core cooks."
+    },
+    {
+      "id": 10,
+      "stamp_top": "JUL 20, 3:00 PM",
+      "stamp_sub": "SOLAR REFLECTION",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "Every south-facing window acts like a greenhouse magnifying glass. Before sunset, you climb a chair and tape shiny aluminum foil and thick cardboard across every glass pane, shiny side outward. Blocking direct solar gain cuts indoor heat by ten full degrees."
+    },
+    {
+      "id": 11,
+      "stamp_top": "JUL 21, DAY 03",
+      "stamp_sub": "UNDERGROUND SANCTUARY  •  +22°C",
+      "env": "quiet_night",
+      "sfx": "door_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "On Day Three, you abandon the upper floors completely. You haul a foam mat, cotton sheets, and your water jugs down into the stone basement. Earth mass beneath the frost line ignores the sun outside and holds a steady twenty-two degrees."
+    },
+    {
+      "id": 12,
+      "stamp_top": "JUL 21, 10:30 PM",
+      "stamp_sub": "THERMAL CHIMNEY TRICK",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "At night you turn the house itself into a giant passive lung. You crack one low north-facing cellar vent and prop open a single high attic window. Trapped hot air rushes out the roof, pulling the coolest midnight breeze straight across your cellar floor."
+    },
+    {
+      "id": 13,
+      "stamp_top": "JUL 22, DAY 04",
+      "stamp_sub": "THE ZEER POT COOLER",
+      "env": "quiet_night",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "With the fridge dead, medicine and fresh food spoil in hours. You nest a small terracotta clay pot inside a larger one, pack damp sand tightly between the walls, and cover it with a wet rag. As water evaporates outward, it pulls heat out of the inner chamber."
+    },
+    {
+      "id": 14,
+      "stamp_top": "JUL 22, 2:00 PM",
+      "stamp_sub": "EVAPORATIVE CANOPY",
+      "env": "quiet_night",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "pan_left",
+      "text": "At peak afternoon heat, you stop moving altogether. You stretch a damp cotton bedsheet across two rafters above your floor mat like a pale canopy. Every slight movement of basement air turns that damp cloth into a silent miniature cooling shroud."
+    },
+    {
+      "id": 15,
+      "stamp_top": "JUL 23, DAY 05",
+      "stamp_sub": "HIGHWAY MELTDOWN",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "Out on the county highway, nobody is driving out anymore. Asphalt softens into black tar at fifty-five degrees ground temperature, shredding overheated tires and stranding vehicles along the shoulder with hoods popped wide open."
+    },
+    {
+      "id": 16,
+      "stamp_top": "JUL 24, 2:00 AM",
+      "stamp_sub": "GOING NOCTURNAL",
+      "env": "quiet_night",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "So you flip your biological clock upside down—just like desert animals have done for a million years. You sleep motionless in the cellar from ten in the morning to seven at night, and step outside strictly at two in the morning when the air drops twenty degrees."
+    },
+    {
+      "id": 17,
+      "stamp_top": "JUL 25, DAY 07",
+      "stamp_sub": "DRY CREEK BED",
+      "env": "quiet_night",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "On Night Seven, your flashlight sweeps across the prairie creek behind the barn—and your stomach drops. The stream is gone. Only cracked tan clay polygons and one shrinking muddy puddle remain."
+    },
+    {
+      "id": 18,
+      "stamp_top": "JUL 26, DAY 08",
+      "stamp_sub": "SOLAR UV DISINFECTION",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "When fire risks burning your house down, you turn the enemy into a tool. Six hours of direct blistering sun on clear plastic water bottles resting on corrugated tin kills ninety-nine percent of bacteria through ultraviolet radiation and thermal pasteurization."
+    },
+    {
+      "id": 19,
+      "stamp_top": "JUL 26, 9:40 PM",
+      "stamp_sub": "ELECTROLYTE SURVIVAL",
+      "env": "quiet_night",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "pan_right",
+      "text": "Drinking gallons of plain water in fifty-degree heat can actually kill you by flushing critical sodium out of your bloodstream. Every evening you stir one half-teaspoon of plain salt and six teaspoons of sugar into every liter—an emergency oral rehydration formula."
+    },
+    {
+      "id": 20,
+      "stamp_top": "JUL 27, DAY 09",
+      "stamp_sub": "HIDDEN 40-GALLON RESERVE",
+      "env": "quiet_night",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Most people panic when the tub runs low, forgetting the forty-gallon steel tank standing silently in their own basement corner. You shut the cold inlet valve, crack an upstairs faucet to break the vacuum, and drain crystal-clean gravity water straight from the hot water heater."
+    },
+    {
+      "id": 21,
+      "stamp_top": "JUL 28, DAY 10",
+      "stamp_sub": "THE CONVECTION OVEN TRAP",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Here is the most dangerous instinct during a blackout heatwave: running a battery fan once indoor air passes thirty-eight degrees. Above skin temperature, blowing superheated air over your body doesn't cool you—it turns your room into a convection oven and speeds up heat stroke."
+    },
+    {
+      "id": 22,
+      "stamp_top": "JUL 29, DAY 11",
+      "stamp_sub": "SPOILED PANTRY",
+      "env": "indoor_cold",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Upstairs in the blazing pantry, your flashlight catches three metal food cans with visibly bulged, domed lids leaking dark syrup down the shelf. Extreme heat accelerates bacterial gas inside damaged seams. Eating one poisoned can during a grid collapse is a death sentence."
+    },
+    {
+      "id": 23,
+      "stamp_top": "JUL 30, DAY 12",
+      "stamp_sub": "SOLAR BOX OVEN",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "You never light a stove indoors when the house is already fighting fifty degrees. Instead, you line a cardboard box with aluminum foil, lay a glass pane on top, and set a matte-black pot of rice on the porch steps. In ninety minutes, sunlight boils lunch with zero indoor heat."
+    },
+    {
+      "id": 24,
+      "stamp_top": "JUL 31, 11:20 PM",
+      "stamp_sub": "WILDFIRE ON THE HORIZON",
+      "env": "wind_light",
+      "sfx": "fire_02",
+      "fx": "fire_glow",
+      "motion": "zoom_in",
+      "text": "Late on Day Thirteen, the night sky turns hazy amber. Twelve miles west across the bone-dry prairie, a thin jagged ribbon of orange wildfire crawls along the flat horizon, throwing ash clouds upward into the dead air."
+    },
+    {
+      "id": 25,
+      "stamp_top": "AUG 01, 3:10 AM",
+      "stamp_sub": "DEFENSIBLE PERIMETER",
+      "env": "quiet_night",
+      "sfx": "wind_02",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "You don't wait to see if the wind shifts. At three in the morning you take a steel rake and clear every brittle weed, dry twig, and dead leaf thirty feet back from your wooden walls until a ring of bare dirt protects the house."
+    },
+    {
+      "id": 26,
+      "stamp_top": "AUG 02, DAY 15",
+      "stamp_sub": "HEAT EXHAUSTION WARNING",
+      "env": "quiet_night",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Day Fifteen hits with splitting headaches and nausea. You recognize the line immediately: cool pale sweating means heat exhaustion; hot dry skin and confusion means lethal heat stroke. You press soaking rags straight over the pulse arteries at your neck and wrists until your pulse steadies."
+    },
+    {
+      "id": 27,
+      "stamp_top": "AUG 03, DAY 16",
+      "stamp_sub": "CELLAR WATER CRISIS",
+      "env": "quiet_night",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "By Day Sixteen, eight empty crushed plastic jugs line the concrete wall. Only three half-full gallons remain. In winter you can melt snow outside your door. In a drought heatwave, water is invisible—unless you know how to pull it from air and stone."
+    },
+    {
+      "id": 28,
+      "stamp_top": "AUG 04, 4:30 AM",
+      "stamp_sub": "PRE-DAWN DEW HARVEST",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "Just before dawn, air hits its lowest temperature of the twenty-four-hour cycle. You stake a clean plastic sheet low across four fence posts with a smooth stone weighting the center. Every morning, cool condensation beads along the plastic and drips a precious cup of clean water."
+    },
+    {
+      "id": 29,
+      "stamp_top": "AUG 04, 1:00 PM",
+      "stamp_sub": "THE SOLAR STILL REALITY",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "Movies pretend a desert solar pit gives you gallons a day. In reality, digging a pit in fifty-degree heat burns more sweat than one small plastic sheet ever recovers—unless you dig strictly at three in the morning and pack it with fresh green weeds."
+    },
+    {
+      "id": 30,
+      "stamp_top": "AUG 05, DAY 18",
+      "stamp_sub": "THE SILENT TOWN",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "Three miles away, the town water tower stands hollow as a drum over empty blistered streets. Supermarkets were stripped of bottled water within four hours of Day One. Anyone who didn't solve water by Week Two is already walking the county roads."
+    },
+    {
+      "id": 31,
+      "stamp_top": "AUG 06, 2:15 AM",
+      "stamp_sub": "THE OLD HAND PUMP",
+      "env": "quiet_night",
+      "sfx": "snow_02",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "That leaves one forgotten asset buried in weeds behind the red barn: an eighty-year-old cast-iron hand pump tapped forty feet down into the deep prairie aquifer. At two-fifteen in the morning, you slip quietly along the fence line with a metal bucket."
+    },
+    {
+      "id": 32,
+      "stamp_top": "AUG 06, 2:25 AM",
+      "stamp_sub": "DEEP AQUIFER WATER",
+      "env": "quiet_night",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You pour two cups of priming water down the rusted throat and heave the iron handle up and down. First a dry rasp—then a thick, cold rush of muddy groundwater slams into the bucket. Cold enough to make your knuckles ache."
+    },
+    {
+      "id": 33,
+      "stamp_top": "AUG 06, 3:05 AM",
+      "stamp_sub": "CHARCOAL & SAND FILTER",
+      "env": "quiet_night",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Back in the cellar, you cut the bottom off a plastic jug and layer cotton cloth, crushed black charcoal, fine sand, and clean gravel. Muddy brown water pours in the top and drips crystal-clear into a glass jar—ready to boil or solar-disinfect before sunrise."
+    },
+    {
+      "id": 34,
+      "stamp_top": "AUG 08, 11:40 PM",
+      "stamp_sub": "THE GENERATOR BEACON",
+      "env": "quiet_night",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "In winter, chimney smoke gives away your sanctuary. In a summer blackout, it is noise. Half a mile down the road, a neighbor fires up a loud portable generator—and in dead rural silence, that rattling motor carries two miles straight into the ears of desperate strangers."
+    },
+    {
+      "id": 35,
+      "stamp_top": "AUG 09, 1:50 AM",
+      "stamp_sub": "SILENCE UNDERGROUND",
+      "env": "quiet_night",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You kill your camp lantern the instant gravel crunches outside. Beneath the tiny barred cellar vent, you sit completely motionless in the pitch dark as two pairs of boots pause by your dry porch—see a dark, silent, foil-covered shell—and keep walking."
+    },
+    {
+      "id": 36,
+      "stamp_top": "AUG 10, DAY 22",
+      "stamp_sub": "THE HABOOB WALL",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "On Day Twenty-Two, the heat dome finally begins to buckle—and it does not go quietly. Across the western flatlands, a thousand-foot wall of rust-brown prairie dust swallows the red barn whole and charges straight toward your yard at sixty miles an hour."
+    },
+    {
+      "id": 37,
+      "stamp_top": "AUG 10, 5:12 PM",
+      "stamp_sub": "SEALING AGAINST SILT",
+      "env": "blizzard",
+      "sfx": "door_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Superfine alkaline dust shreds lungs and ruins stored water in minutes. You sprint through the orange gloom stuffing soaking-wet folded towels tightly beneath the front door threshold and cellar hatch before the pressure wave hits."
+    },
+    {
+      "id": 38,
+      "stamp_top": "AUG 10, 5:25 PM",
+      "stamp_sub": "RED MIDDAY DARKNESS",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "For nine solid hours, afternoon turns pitch-orange. Horizontal grit scours the clapboard paint off the siding while dry oaks whip violently outside. Down in the sealed stone cellar, the air stays cool, quiet, and breathable."
+    },
+    {
+      "id": 39,
+      "stamp_top": "AUG 14, DAY 26",
+      "stamp_sub": "THE COLD FRONT ARRIVES",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Four days later, towering bruised-blue thunderheads finally tear the stagnant heat dome apart. For the first time in a month, cool rain smells like iron across the prairie—and heavy silver raindrops slam onto your tin roof."
+    },
+    {
+      "id": 40,
+      "stamp_top": "AUG 18, DAY 30",
+      "stamp_sub": "GRID RESTORED",
+      "env": "dawn_calm",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "On the afternoon of Day Thirty, a sharp mechanical click echoes upstairs. The hallway ceiling fan twitches once, spins slowly, and picks up speed. In the kitchen, the refrigerator shudders back to life with a cool electric hum."
+    },
+    {
+      "id": 41,
+      "stamp_top": "AUG 18, 4:30 PM",
+      "stamp_sub": "30 DAYS SURVIVED",
+      "env": "dawn_calm",
+      "sfx": "door_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You step back onto the wooden porch into clean twenty-six-degree rain-washed air, watching utility repair trucks roll past the wet county road. You survived fifty degrees without power because you went underground, lived at night, guarded your salt and water, and stayed silent."
+    },
+    {
+      "id": 42,
+      "stamp_top": "NEXT TRANSMISSION",
+      "stamp_sub": "THE BUNKER LOG  •  EP. 03",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You survived freezing at minus forty. You survived cooking at plus fifty. Next time, the dam upstream fails in the middle of the night—and you have ninety seconds before the valley fills with black water. Subscribe, and stay inside."
+    }
+  ]
+}
