@@ -3,7 +3,7 @@
 **Author:** AACE  
 **Official Studio & Ordering Portal:** https://wuw326078-coder.github.io/aace-studio/  
 **YouTube Channel:** https://www.youtube.com/@SketchyLedgerTV  
-**Episode 1 (V2 14:02 Masterpiece) Live:** https://youtu.be/IZJfFFuPN1k  
+**Episode 1 (V2 14:04 Masterpiece) Live:** https://youtu.be/vfzFYUW-FYo  
 
 ## What V2 Delivers (1:1 Clean Flat-2D Survival Thriller Pipeline)
 End-to-end automated production engine (`v2_shelter_log/build_bunker_log_v2.py`) built for high-AVD YouTube long-form documentaries and >60s TikTok Creator Rewards vertical cuts:

@@ -7,7 +7,7 @@ const { chromium } = require('playwright-core');
 
 const PROFILE_DIR = '/Users/wu/.gemini/antigravity/scratch/yt-paint-explainer/.youtube_chrome_profile';
 const V2 = '/Users/wu/.gemini/antigravity/scratch/the-bunker-log/v2_shelter_log';
-const MP4 = path.join(V2, 'ep01_v2_shelter_log_16x9_1080p.mp4');
+const MP4 = path.join(V2, 'ep01_v2_shelter_log_16x9_upload.mp4');
 const THUMB = path.join(V2, 'thumbnail_v2_minimal_day30.jpg');
 
 async function main() {
@@ -39,7 +39,13 @@ async function main() {
     headless: true,
     userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36',
     viewport: { width: 1440, height: 960 },
-    args: ['--disable-blink-features=AutomationControlled', '--no-sandbox'],
+    args: [
+      '--disable-blink-features=AutomationControlled',
+      '--no-sandbox',
+      '--disable-background-timer-throttling',
+      '--disable-renderer-backgrounding',
+      '--disable-backgrounding-occluded-windows',
+    ],
   });
   const page = ctx.pages()[0] || await ctx.newPage();
   await page.goto('https://studio.youtube.com/channel/UCYOn7aHVuPdkRZ2qWk4t7iw/videos', {
@@ -94,25 +100,8 @@ async function main() {
   });
   console.log('DRAFT_URL:', draftUrl);
 
-  // Attempt custom thumbnail upload (note gracefully if SMS verification locks it)
-  try {
-    const thumbInput = page.locator('input#file-loader[type="file"], ytcp-thumbnails-compact-editor-uploader input[type="file"]').first();
-    if (await thumbInput.count()) {
-      await thumbInput.setInputFiles(THUMB);
-      await page.waitForTimeout(2500);
-      const bodyTxt = await page.evaluate(() => document.body.innerText);
-      if (bodyTxt.includes('验证') || bodyTxt.includes('Verify')) {
-        console.log('THUMBNAIL_STATUS: PHONE_VERIFY_REQUIRED');
-        // Dismiss verify modal if opened
-        await page.keyboard.press('Escape').catch(() => {});
-        await page.waitForTimeout(1000);
-      } else {
-        console.log('THUMBNAIL_STATUS: ATTACHED');
-      }
-    }
-  } catch (e) {
-    console.log('THUMBNAIL_STATUS: SKIPPED -', e.message);
-  }
+  // Skip custom thumbnail during upload while YouTube SMS verification is pending (avoids blocking verify modal interrupting chunked upload)
+  console.log('THUMBNAIL_NOTE: Ready at thumbnail_v2_minimal_day30.jpg (apply after 1-time YouTube SMS verification)');
 
   // Audience: Not made for kids
   const notKids = page.locator('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"], tp-yt-paper-radio-button[name="NOT_MADE_FOR_KIDS"]').first();
@@ -140,12 +129,14 @@ async function main() {
 
   // STRICT 100% upload completion wait (NEVER exit early on "已完成 2%"!)
   let uploadDone = false;
-  for (let i = 0; i < 180; i++) {
+  for (let i = 0; i < 200; i++) {
     const prog = await page.evaluate(() => {
-      const el = document.querySelector('ytcp-video-upload-progress');
+      const dlg = document.querySelector('ytcp-uploads-dialog');
+      const el = dlg ? dlg.querySelector('ytcp-video-upload-progress, .progress-label, span.progress-label') : document.querySelector('ytcp-video-upload-progress');
       return el ? el.innerText.replace(/\s+/g, ' ').trim() : '';
     });
-    if (i % 5 === 0) console.log(`[Upload wait ${i * 3}s] ${prog}`);
+    if (i % 3 === 0) console.log(`[Upload wait ${i * 3}s] ${prog}`);
+    if (i === 10) await page.screenshot({ path: path.join(V2, 'yt_v2_upload_mid.png') });
     const stillUploading = prog.includes('正在上传') || prog.includes('Uploading');
     const finished =
       prog.includes('上传完毕') ||
@@ -180,6 +171,11 @@ async function main() {
     return a ? a.href : '';
   });
   console.log('YOUTUBE_V2_PUBLISHED_URL:', finalUrl || draftUrl);
+  await page.goto('https://studio.youtube.com/channel/UCYOn7aHVuPdkRZ2qWk4t7iw/videos/upload', { waitUntil: 'domcontentloaded', timeout: 45000 }).catch(() => {});
+  await page.waitForTimeout(4500);
+  await page.screenshot({ path: path.join(V2, 'yt_v2_videos_list.png') });
+  const rowsTxt = await page.evaluate(() => document.body.innerText.slice(0, 1200).replace(/\s+/g, ' '));
+  console.log('STUDIO_VIDEOS_VERIFY:', rowsTxt);
   await ctx.close();
 }
 
