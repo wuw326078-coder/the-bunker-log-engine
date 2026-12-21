@@ -1,0 +1,556 @@
+{
+  "title": "How You Would Survive 30 Days Without Power at -40°C",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-2%",
+  "pitch": "-2Hz",
+  "chapters": [
+    {"start_shot": 1,  "title": "Day 1: The Night the Grid Dies"},
+    {"start_shot": 12, "title": "Day 2: Whiteout & The Lifeline"},
+    {"start_shot": 18, "title": "Day 4: Shrinking Your World to One Room"},
+    {"start_shot": 27, "title": "Day 9: Buried Alive & The Silent Killer"},
+    {"start_shot": 33, "title": "Day 15: Water, Calories & Cabin Fever"},
+    {"start_shot": 40, "title": "Day 20-30: Midnight Knocks & The False Thaw"}
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "stamp_top": "NOV 14, DAY 01",
+      "stamp_sub": "DAKOTA PRAIRIE  •  -12°C",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "It is November fourteenth. The prairie has been strangely quiet all afternoon. Not a bird on the fence line, not a truck on the county road—just a flat gray sky dropping fast over your farmhouse."
+    },
+    {
+      "id": 2,
+      "stamp_top": "NOV 14, 4:15 PM",
+      "stamp_sub": "FRONT PORCH  •  -15°C",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You stack birch logs onto the porch, armful by armful. You don't know yet that you won't hear an electric hum again for thirty days. You just know the wind tastes like iron."
+    },
+    {
+      "id": 3,
+      "stamp_top": "NOV 14, 4:42 PM",
+      "stamp_sub": "COUNTY LINE  •  GRID FAILURE",
+      "env": "wind_light",
+      "sfx": "elec_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At four forty-two, the horizon flashes bright electric green. Three miles down the road, a substation transformer tears itself apart under freezing rain—and the sound rolls across the field like a cannon shot."
+    },
+    {
+      "id": 4,
+      "stamp_top": "NOV 14, 4:43 PM",
+      "stamp_sub": "KITCHEN  •  POWER OUT",
+      "env": "indoor_cold",
+      "sfx": "elec_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Inside, the refrigerator dies mid-cycle. The furnace fan coasts to a stop. For the first time in years, you hear what total silence actually sounds like—and your own breath hangs white in the kitchen air."
+    },
+    {
+      "id": 5,
+      "stamp_top": "NOV 14, 7:10 PM",
+      "stamp_sub": "CELL TOWER  •  NO SERVICE",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You grab your phone. Two bars flicker to one, then vanish. Through the window, the red beacon on the valley cell tower blinks twice on backup battery—and goes black."
+    },
+    {
+      "id": 6,
+      "stamp_top": "NOV 14, 9:30 PM",
+      "stamp_sub": "PORCH THERMOMETER  •  -28°C",
+      "env": "blizzard",
+      "sfx": "wind_02",
+      "fx": "snow_light",
+      "motion": "zoom_in",
+      "text": "Outside the porch beam, the mercury isn't drifting down—it is plummeting. Minus eighteen. Minus twenty-four. Minus twenty-eight. An arctic vortex has locked over the plains, and nothing is moving on any highway."
+    },
+    {
+      "id": 7,
+      "stamp_top": "NOV 14, 10:05 PM",
+      "stamp_sub": "PANTRY AUDIT",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "You sweep a flashlight across your pantry shelves and do the math fast. A dozen unlabeled cans, one sack of oats, four plastic gallon jugs of water. Enough for a weekend storm. Nowhere near a month."
+    },
+    {
+      "id": 8,
+      "stamp_top": "NOV 14, 10:40 PM",
+      "stamp_sub": "WEATHER RADIO  •  STATIC",
+      "env": "wind_light",
+      "sfx": "elec_02",
+      "fx": "snow_light",
+      "motion": "zoom_out",
+      "text": "Your hand-crank radio gives you two broken sentences through static: regional transmission towers are down, repair crews are grounded. Out past the frosted glass, your woodshed sits barely half full."
+    },
+    {
+      "id": 9,
+      "stamp_top": "NOV 15, 2:15 AM",
+      "stamp_sub": "UPSTAIRS WALL  •  -2°C INDOORS",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At two in the morning, a sharp metallic crack wakes you from under three quilts. Inside the exterior wall, standing water in the copper pipes is expanding into ice—and an inch of ice can split solid brass."
+    },
+    {
+      "id": 10,
+      "stamp_top": "NOV 15, 2:22 AM",
+      "stamp_sub": "BASEMENT  •  MAIN VALVE",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You bolt down the cellar stairs with a flashlight wedged on the steps and wrench the red main shutoff valve clockwise until your knuckles burn. If those pipes burst on Day One, your floor turns into a skating rink."
+    },
+    {
+      "id": 11,
+      "stamp_top": "NOV 15, 2:35 AM",
+      "stamp_sub": "BATHROOM  •  LAST PRESSURE",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "pan_left",
+      "text": "Before you bleed the lines dry, you open the tub faucet and catch every last drop of gravity pressure. One full clawfoot tub, four steel pots, every jug you own—that is your lifeline for the next two weeks."
+    },
+    {
+      "id": 12,
+      "stamp_top": "NOV 15, DAY 02",
+      "stamp_sub": "WHITEOUT  •  -34°C",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "snow_heavy",
+      "motion": "pan_right",
+      "text": "Dawn never really arrives on Day Two. By seven in the morning, horizontal wind is screaming across the prairie at fifty miles an hour, burying the fence line and erasing the county road completely."
+    },
+    {
+      "id": 13,
+      "stamp_top": "NOV 15, 8:10 AM",
+      "stamp_sub": "PORCH RAIL  •  LIFELINE ROPE",
+      "env": "blizzard",
+      "sfx": "snow_02",
+      "fx": "snow_heavy",
+      "motion": "zoom_in",
+      "text": "Before visibility drops to zero, you do the one thing prairie homesteaders learned a hundred and forty years ago. You knot a thick hemp rope tight around the porch post and run it straight out to the woodshed."
+    },
+    {
+      "id": 14,
+      "stamp_top": "NOV 15, 8:25 AM",
+      "stamp_sub": "ZERO VISIBILITY  •  -36°C",
+      "env": "blizzard",
+      "sfx": "snow_01",
+      "fx": "snow_heavy",
+      "motion": "pan_left",
+      "text": "In a true prairie whiteout, sky and ground merge into the same blank white wall. People have frozen to death ten yards from their own front steps because they let go of the rope and walked in a circle."
+    },
+    {
+      "id": 15,
+      "stamp_top": "NOV 15, 5:40 PM",
+      "stamp_sub": "LIVING ROOM  •  HEAT LOSS",
+      "env": "indoor_cold",
+      "sfx": "wind_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Back inside, your flashlight catches a pale ribbon of frost mist leaking straight through a hairline crack at the top of the window sash. Every loose seam in a wooden house is a vacuum sucking heat into the dark."
+    },
+    {
+      "id": 16,
+      "stamp_top": "NOV 15, 8:00 PM",
+      "stamp_sub": "NIGHT TWO  •  -38°C OUTSIDE",
+      "env": "quiet_night",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "You sit beside a single oil lamp staring at the black panes. That is when the real rule of winter survival hits you: you cannot heat a whole house without power. Trying to heat all of it will kill you."
+    },
+    {
+      "id": 17,
+      "stamp_top": "NOV 16, DAY 03",
+      "stamp_sub": "WINDOW SEALING",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "On Day Three, you stop thinking like a homeowner and start thinking like a submariner. You stand on a kitchen chair and jam rolled wool rags and torn towel strips into every whistling window gap until the draft stops."
+    },
+    {
+      "id": 18,
+      "stamp_top": "NOV 17, DAY 04",
+      "stamp_sub": "ONE-ROOM MICROCLIMATE",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Look at your house in cross-section. Five rooms of empty frozen air—and one tiny downstairs parlor with the cast-iron stove. You abandon the upstairs. You abandon the hallway. Your entire world shrinks to twelve feet by twelve."
+    },
+    {
+      "id": 19,
+      "stamp_top": "NOV 17, 11:20 AM",
+      "stamp_sub": "HALLWAY BULKHEAD",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You climb a step-stool and hammer brass tacks into heavy wool blankets straight across the doorway frame, sealing the edges with duct tape. Every closed room outside becomes an extra layer of dead-air insulation."
+    },
+    {
+      "id": 20,
+      "stamp_top": "NOV 17, 1:45 PM",
+      "stamp_sub": "SHELTER WITHIN A SHELTER",
+      "env": "indoor_fire",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Then you build a room inside your room. You drag a mattress onto the floor, pitch your small camping tent right on top of it, and drape folded plaid quilts over the roof. Your own body heat can warm a tent by ten degrees."
+    },
+    {
+      "id": 21,
+      "stamp_top": "NOV 17, 4:10 PM",
+      "stamp_sub": "COLD FLUE PLUG",
+      "env": "indoor_cold",
+      "sfx": "fire_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "When you strike a match inside the cast-iron stove, disaster strikes instantly. Heavy, freezing air sitting inside the chimney acts like a solid cork—and thick gray smoke erupts straight back into your sealed room."
+    },
+    {
+      "id": 22,
+      "stamp_top": "NOV 17, 4:14 PM",
+      "stamp_sub": "PRIMING THE DRAFT",
+      "env": "indoor_fire",
+      "sfx": "fire_03",
+      "fx": "fire_glow",
+      "motion": "zoom_in",
+      "text": "If you panic and keep piling on logs, you will choke yourself out. Instead, you twist dry newspaper into a tight torch, light the tip, and hold it straight up against the open flue damper. Three seconds later, the cold plug breaks and the smoke roars upward."
+    },
+    {
+      "id": 23,
+      "stamp_top": "NOV 17, 5:00 PM",
+      "stamp_sub": "SANCTUARY  •  +14°C",
+      "env": "indoor_fire",
+      "sfx": null,
+      "fx": "fire_glow",
+      "motion": "zoom_out",
+      "text": "For the first time in ninety-six hours, real orange fire crackles behind the iron glass. You sit cross-legged on the boards and hold your stiff hands out toward the grate. Hope isn't a feeling in winter—it is thermal mass."
+    },
+    {
+      "id": 24,
+      "stamp_top": "NOV 18, 8:30 PM",
+      "stamp_sub": "THERMAL BATTERY TRICK",
+      "env": "indoor_fire",
+      "sfx": null,
+      "fx": "fire_glow",
+      "motion": "pan_right",
+      "text": "You can't stay awake all night feeding wood. So every evening you line four dry clay bricks and river stones across the hot stove top. Never wet stones—moisture makes them explode. Dry brick absorbs heat like a battery."
+    },
+    {
+      "id": 25,
+      "stamp_top": "NOV 19, 3:00 AM",
+      "stamp_sub": "INSIDE THE TENT  •  -39°C OUTSIDE",
+      "env": "quiet_night",
+      "sfx": "wind_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Wrapped in wool towels and slid to the foot of your sleeping bag, those heated bricks radiate gentle warmth straight until dawn. Three feet beyond the tent zipper, your water cup freezes solid. Inside, you actually sleep."
+    },
+    {
+      "id": 26,
+      "stamp_top": "NOV 21, DAY 08",
+      "stamp_sub": "WOOD BASKET  •  CRITICAL",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "By Day Eight, the rhythm breaks. You look down at the wicker basket beside the stove. Only five split logs remain. The porch stack is already gone—which means you have to go back outside to the shed."
+    },
+    {
+      "id": 27,
+      "stamp_top": "NOV 22, DAY 09",
+      "stamp_sub": "FRONT DOOR  •  BURIED ALIVE",
+      "env": "blizzard",
+      "sfx": "door_01",
+      "fx": "snow_heavy",
+      "motion": "zoom_in",
+      "text": "You pull the wooden front door inward—and freeze. There is no porch. There is no sky. Four days of gale-force drifting have packed a solid six-foot wall of concrete-hard snow flush against your doorway."
+    },
+    {
+      "id": 28,
+      "stamp_top": "NOV 22, 10:15 AM",
+      "stamp_sub": "THE TRENCH  •  -40°C WINDCHILL",
+      "env": "blizzard",
+      "sfx": "snow_01",
+      "fx": "snow_heavy",
+      "motion": "pan_right",
+      "text": "You claw through the drift with a steel shovel, following the buried hemp rope inch by inch toward the woodshed. Every gust steals the breath from your lungs, turning exposed eyelashes to brittle white needles."
+    },
+    {
+      "id": 29,
+      "stamp_top": "NOV 22, 11:05 AM",
+      "stamp_sub": "THE SWEAT TRAP",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "snow_light",
+      "motion": "zoom_in",
+      "text": "Halfway through splitting birch at the stump, you feel something far deadlier than the wind: a warm bead of sweat rolling down your forehead. Arctic survival has one unforgiving law—if you sweat, you freeze. You drop the axe and rest before your shirt turns to ice."
+    },
+    {
+      "id": 30,
+      "stamp_top": "NOV 23, DAY 10",
+      "stamp_sub": "NEIGHBOR'S GARAGE  •  10:45 PM",
+      "env": "quiet_night",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Across the field that night, you notice a faint orange glow behind the tiny window of your neighbor's shut garage. No chimney smoke—just a charcoal grill lit indoors to beat the forty-below cold."
+    },
+    {
+      "id": 31,
+      "stamp_top": "NOV 24, DAY 11",
+      "stamp_sub": "CARBON MONOXIDE  •  SILENT KILLER",
+      "env": "quiet_night",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "That is the deadliest mistake of every winter blackout. Burning charcoal or running a generator inside a closed space fills the floor with odorless carbon monoxide. You don't cough. You just get sleepy—and never wake up."
+    },
+    {
+      "id": 32,
+      "stamp_top": "NOV 24, 1:10 PM",
+      "stamp_sub": "VENTILATION CHECK",
+      "env": "indoor_fire",
+      "sfx": null,
+      "fx": "fire_glow",
+      "motion": "pan_left",
+      "text": "Even with a vented cast-iron stove, you never seal your shelter airtight. Twice a day you crack the window sash half an inch with a wooden wedge. Losing two degrees of warmth is the price of waking up tomorrow."
+    },
+    {
+      "id": 33,
+      "stamp_top": "NOV 28, DAY 15",
+      "stamp_sub": "WATER CRISIS",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Day Fifteen hits harder than the cold. You tip your last plastic jug over a tin cup and watch six pathetic drops hit the metal. Through the bathroom door, the clawfoot tub sits bone dry."
+    },
+    {
+      "id": 34,
+      "stamp_top": "NOV 28, 11:30 AM",
+      "stamp_sub": "WHY YOU NEVER EAT SNOW",
+      "env": "wind_light",
+      "sfx": "wind_02",
+      "fx": "snow_light",
+      "motion": "zoom_in",
+      "text": "Your throat burns like sandpaper, and there are ten thousand tons of clean white snow sitting outside your porch. Do not eat it. Melting ice inside your stomach strips core body heat and triggers rapid hypothermia from the inside out."
+    },
+    {
+      "id": 35,
+      "stamp_top": "NOV 28, 12:15 PM",
+      "stamp_sub": "THE WATER STARTER RULE",
+      "env": "indoor_fire",
+      "sfx": "fire_02",
+      "fx": "fire_glow",
+      "motion": "zoom_in",
+      "text": "Instead, you pour half a cup of precious liquid water into the bottom of a stockpot first, then spoon packed snow slowly on top. Without that starter layer, snow scorches dry against hot steel and leaves you with bitter, ruined soup."
+    },
+    {
+      "id": 36,
+      "stamp_top": "NOV 29, DAY 16",
+      "stamp_sub": "4,000 CALORIES A DAY",
+      "env": "indoor_fire",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "pan_right",
+      "text": "Cold turns your body into a furnace that burns twice its normal fuel. By oil lamp every evening, you eat heavy fats before bed—peanut butter straight off the spoon, thick oats, salted pork. Digesting fat keeps your core furnace burning till morning."
+    },
+    {
+      "id": 37,
+      "stamp_top": "NOV 30, DAY 17",
+      "stamp_sub": "EARTH CELLAR  •  +4°C",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Everything upstairs has turned to stone, except for the tiny earthen cellar six feet below the floorboards. Beneath the frost line, the soil holds a steady four degrees above freezing—protecting the last glass jars from shattering."
+    },
+    {
+      "id": 38,
+      "stamp_top": "DEC 01, 2:40 AM",
+      "stamp_sub": "FROST QUAKE  •  -42°C",
+      "env": "quiet_night",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At two-forty in the morning, a sound like a rifle shot detonates right behind the house. It isn't an intruder. At forty-two below, sap trapped inside old prairie oaks freezes so violently that solid trunks explode straight down the grain."
+    },
+    {
+      "id": 39,
+      "stamp_top": "DEC 02, DAY 19",
+      "stamp_sub": "CABIN FEVER",
+      "env": "quiet_night",
+      "sfx": "horror_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "By Day Nineteen, the silence stops feeling peaceful and starts feeling heavy. Nineteen chalk tally marks scratch across the plaster wall. Without a strict daily routine—melt water, split wood, log the temperature—your mind starts inventing footsteps in the wind."
+    },
+    {
+      "id": 40,
+      "stamp_top": "DEC 03, DAY 20",
+      "stamp_sub": "THE VALLEY AT DUSK",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Except on Day Twenty, the footsteps aren't in your head. Three weeks into a total grid collapse, desperation travels fast. Look across a dark valley at dusk: one lit window and a towering plume of chimney smoke is a lighthouse for everyone who ran out."
+    },
+    {
+      "id": 41,
+      "stamp_top": "DEC 03, 7:50 PM",
+      "stamp_sub": "LIGHT DISCIPLINE",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "pan_left",
+      "text": "You run your fingers around every inch of the black wool blanket tacked over your window frame. No sliver of yellow lamp light escapes into the snow. You burn only bone-dry birch so your chimney exhaust stays almost invisible."
+    },
+    {
+      "id": 42,
+      "stamp_top": "DEC 04, 1:17 AM",
+      "stamp_sub": "FRESH TRACKS  •  FRONT PORCH",
+      "env": "quiet_night",
+      "sfx": "snow_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At one-seventeen in the morning, the crunch of snow on your porch steps cuts straight through the dark. Fresh boot prints trail up from the county road. A hooded silhouette stops inches from your front door."
+    },
+    {
+      "id": 43,
+      "stamp_top": "DEC 04, 1:18 AM",
+      "stamp_sub": "THREE KNOCKS",
+      "env": "quiet_night",
+      "sfx": "door_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Three heavy knocks rattle the frosted glass. Your heart hammers against your ribs as you stand frozen in the unlit entryway, deadbolt steel gleaming in the dark. One wrong choice right here ends three weeks of discipline."
+    },
+    {
+      "id": 44,
+      "stamp_top": "DEC 04, 1:19 AM",
+      "stamp_sub": "THE DEADBOLT DECISION",
+      "env": "quiet_night",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Through the frost-cleared slit, you see a stranger shaking uncontrollably in a torn jacket, holding up an empty tin canteen. You keep your hand firmly on the brass deadbolt. You never open your sanctuary door at midnight."
+    },
+    {
+      "id": 45,
+      "stamp_top": "DEC 04, 1:24 AM",
+      "stamp_sub": "THE PORCH DROP",
+      "env": "wind_light",
+      "sfx": "door_02",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "Instead, you keep the inner storm door latched, slide a steaming steel thermos of hot broth and two cans onto the outer porch crate through the vent hatch, and click the steel lock shut. You help a human being survive the night—without ever exposing what is behind your door."
+    },
+    {
+      "id": 46,
+      "stamp_top": "DEC 07, DAY 24",
+      "stamp_sub": "THE FALSE THAW TRAP",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "On Day Twenty-Four, the clouds split and pale blue sky peeks over the prairie. It is the cruelest trap of winter. Down the road, people celebrate early and toss their last logs into roaring bonfires—never noticing the violet arctic wall rolling silently behind the horizon."
+    },
+    {
+      "id": 47,
+      "stamp_top": "DEC 07, 2:00 PM",
+      "stamp_sub": "THE HALF-RESERVE RULE",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "You don't celebrate. You step into the shed and check the rule that saved generations of homesteaders: treat half your fuel and half your pantry as empty. Because winter always keeps one last storm hidden in its sleeve."
+    },
+    {
+      "id": 48,
+      "stamp_top": "DEC 09, DAY 26",
+      "stamp_sub": "THE FINAL FRONT  •  -44°C",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "snow_heavy",
+      "motion": "zoom_in",
+      "text": "Forty-eight hours later, the worst blizzard of the entire month slams into the house at noon and turns midday pitch black. Snowdrifts climb almost to the second-story sill as bare oaks bend nearly horizontal."
+    },
+    {
+      "id": 49,
+      "stamp_top": "DEC 10, DAY 27",
+      "stamp_sub": "HOLDING THE LINE",
+      "env": "indoor_fire",
+      "sfx": null,
+      "fx": "fire_glow",
+      "motion": "zoom_out",
+      "text": "While the wind claws at the boarded panes like something alive, you don't panic. You sit calmly beside your quilted indoor tent and slide two dry birch logs onto the orange embers. Preparation turns terror into routine."
+    },
+    {
+      "id": 50,
+      "stamp_top": "DEC 13, DAY 30",
+      "stamp_sub": "DAWN  •  THE BREAK",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "On the morning of Day Thirty, the wind finally dies. The slate sky breaks open in pale gold across the frozen valley—and far on the eastern horizon, two tiny orange utility helicopters trace the downed transmission lines."
+    },
+    {
+      "id": 51,
+      "stamp_top": "DEC 13, 2:14 PM",
+      "stamp_sub": "GRID RESTORED",
+      "env": "dawn_calm",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Then, in the middle of the quiet kitchen, you freeze mid-step. Overhead, the dusty ceiling bulb flickers twice—and blazes bright yellow. Behind you, the refrigerator shudders back to life with a low, electric hum."
+    },
+    {
+      "id": 52,
+      "stamp_top": "DEC 13, 2:20 PM",
+      "stamp_sub": "OUTSIDE AGAIN",
+      "env": "dawn_calm",
+      "sfx": "door_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You push open the wooden front door into blinding golden sunlight. Your breath rises clean in the still air. Out on the county road, two utility bucket trucks roll slowly past the red barn."
+    },
+    {
+      "id": 53,
+      "stamp_top": "LOG COMPLETE",
+      "stamp_sub": "30 DAYS SURVIVED",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "You didn't survive because of an underground concrete fortress or ten thousand dollars of tactical gear. You survived because you shrank your space, respected the cold, guarded your water, and never lost your head."
+    },
+    {
+      "id": 54,
+      "stamp_top": "NEXT TRANSMISSION",
+      "stamp_sub": "THE BUNKER LOG  •  EP. 02",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "Winter is easy to understand: you can always add another blanket. Next time, the grid fails in the middle of July—when the shade hits fifty degrees Celsius and there is nothing left to take off. Subscribe, and stay inside."
+    }
+  ]
+}

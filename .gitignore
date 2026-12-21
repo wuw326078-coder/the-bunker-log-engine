@@ -1,4 +1,5 @@
 *.mp4
+*.mov
 *.wav
 *.mp3
 *.m4a
@@ -7,3 +8,8 @@
 __pycache__/
 .DS_Store
 whatsapp_leads_*.md
+v2_audio_lib/
+v2_shelter_log/work/
+v2_shelter_log/tts_cache/
+v2_shelter_log/scenes/
+ep01_grid_collapse_minus40/
