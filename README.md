@@ -8,7 +8,8 @@
 - Short #1 (90s Day 1 to 1:17 AM): https://youtube.com/shorts/9NKlI3AcPhU
 - Short #2 (65s The Silent Killer at -40°C): https://youtube.com/shorts/SANe6PWXP8A
 - Short #3 (82s 1:17 AM Knock — Would You Open It?): https://youtube.com/shorts/2oskVBiAVnc
-**Episode 2 (+50°C Heatwave Grid Collapse, 12:04):** Script, 42-shot voiceover & real Mixkit audio mastered in `ep02_heatwave/` (auto-finishing render at quota reset).  
+**Episode 2 (+50°C Heatwave Grid Collapse, 12:04) Live:** https://youtu.be/ywjsN_C7g58  
+**Episode 2 Vertical Short (102s):** https://youtube.com/shorts/KljBCPU8UFo  
 
 ## What V2 Delivers (1:1 Clean Flat-2D Survival Thriller Pipeline)
 End-to-end automated production engine (`v2_shelter_log/build_bunker_log_v2.py`) built for high-AVD YouTube long-form documentaries and >60s TikTok Creator Rewards vertical cuts:
