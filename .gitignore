@@ -16,3 +16,8 @@ ep01_grid_collapse_minus40/
 ep02_heatwave/work/
 ep02_heatwave/tts_cache/
 ep02_heatwave/scenes/
+ep03_flood/work/
+ep03_flood/tts_cache/
+ep03_flood/scenes/
+ep03_flood/cover_raw.jpg
+ep03_flood/qa_*

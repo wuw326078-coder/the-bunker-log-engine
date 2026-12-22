@@ -1,0 +1,436 @@
+{
+  "title": "How You Would Survive 30 Days Trapped in a Flooded Valley Without Power",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-2%",
+  "pitch": "-2Hz",
+  "chapters": [
+    {"start_shot": 1,  "title": "2:11 AM: Ninety Seconds Before the Dam Breaks"},
+    {"start_shot": 8,  "title": "Day 1: Trapped Above Black Water"},
+    {"start_shot": 15, "title": "Day 4: Water Everywhere, Nothing to Drink"},
+    {"start_shot": 22, "title": "Day 9: Trench Foot, Mold & Invisible Hazards"},
+    {"start_shot": 29, "title": "Day 16: The Midnight Raft & Passing Strangers"},
+    {"start_shot": 35, "title": "Day 24-30: The Second Surge & Rescue"}
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "stamp_top": "APR 09, 2:11 AM",
+      "stamp_sub": "CEDAR VALLEY  •  DAM SIREN",
+      "env": "blizzard",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "It is two-eleven in the morning on April ninth. After eleven straight days of spring rain, a low metallic wail cuts straight through your bedroom window—the emergency spillway siren four miles upstream."
+    },
+    {
+      "id": 2,
+      "stamp_top": "APR 09, 2:12 AM",
+      "stamp_sub": "UPSTREAM RESERVOIR  •  FAILURE",
+      "env": "blizzard",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Four miles up the gorge, a hairline crack in the eighty-year-old concrete dam splits wide open. Millions of tons of black mud, snapped pine trees, and freezing river water tear straight down the valley floor."
+    },
+    {
+      "id": 3,
+      "stamp_top": "APR 09, 2:12 AM",
+      "stamp_sub": "90 SECONDS TO CLIMB",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You do not try to drive out—cars stall and float away in two feet of moving water. You have ninety seconds. You grab two gallon jugs, your camp lantern, a crowbar, and bolt straight up the wooden staircase."
+    },
+    {
+      "id": 4,
+      "stamp_top": "APR 09, 2:14 AM",
+      "stamp_sub": "BREAKER PANEL  •  MAIN SHUTOFF",
+      "env": "indoor_cold",
+      "sfx": "elec_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Before your feet leave the hallway, you yank the main breaker switch to off. A live electrical panel submerged in muddy floodwater turns your entire ground floor into a lethal electrified trap—and seconds later, the valley transformer blows anyway."
+    },
+    {
+      "id": 5,
+      "stamp_top": "APR 09, 2:15 AM",
+      "stamp_sub": "FIRST WAVE IMPACT",
+      "env": "blizzard",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At two-fifteen, the house shudders like a ship hitting reef. Dark foaming water slams through the front door frame, lifting your kitchen table off the floorboards and swallowing the bottom five steps in thirty seconds."
+    },
+    {
+      "id": 6,
+      "stamp_top": "APR 09, 2:40 AM",
+      "stamp_sub": "THE ATTIC TRAP WARNING",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Here is the mistake that kills more flood survivors than the current itself: climbing into a sealed attic without an axe or crowbar. If water keeps rising to the rafters and you cannot smash through the roof deck, the attic becomes a concrete tomb."
+    },
+    {
+      "id": 7,
+      "stamp_top": "APR 09, 6:30 AM",
+      "stamp_sub": "DAY 01 DAWN  •  VALLEY SUBMERGED",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "When gray dawn breaks, the valley road is gone. The fence line is gone. Only the red peak of your barn and the second story of your wooden farmhouse jut out of a silent brown inland sea stretching to the hills."
+    },
+    {
+      "id": 8,
+      "stamp_top": "APR 09, 8:00 AM",
+      "stamp_sub": "DOWNED POWER LINES",
+      "env": "wind_light",
+      "sfx": "elec_01",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Half-submerged wooden utility poles tilt crazily across the yard, trailing snapped black cables into the brown current. Even when the local grid is dead, someone's backfeeding generator half a mile away can energize a wet line without warning."
+    },
+    {
+      "id": 9,
+      "stamp_top": "APR 09, 10:15 AM",
+      "stamp_sub": "SECOND-FLOOR INVENTORY",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "You empty everything you saved onto the upstairs bed: two plastic jugs of clean water, six tin cans, a coil of rope, dry wool socks, a pocket knife, and an iron crowbar. The valley drainage culvert is buried in mud—this water is not leaving for weeks."
+    },
+    {
+      "id": 10,
+      "stamp_top": "APR 09, 1:40 PM",
+      "stamp_sub": "HOUSE CUTAWAY  •  WATER LINE",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Look at your farmhouse in cross-section. The basement and entire first floor sit drowned beneath nine feet of cold brown silt, oil slicks, and floating furniture. Your entire survivable world is now two upstairs bedrooms and the pitched roof above them."
+    },
+    {
+      "id": 11,
+      "stamp_top": "APR 10, DAY 02",
+      "stamp_sub": "SIGNALING THE SKY",
+      "env": "wind_light",
+      "sfx": "wind_02",
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "Before rescue choppers sweep the flooded county, you climb carefully out the dormer window onto the damp shingles and stake a bright red bedsheet flat across the roof slope. From two thousand feet up, brown wood vanishes into brown water—red contrast saves lives."
+    },
+    {
+      "id": 12,
+      "stamp_top": "APR 10, 4:00 PM",
+      "stamp_sub": "CELL TOWER DROWNED",
+      "env": "indoor_cold",
+      "sfx": "elec_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Your phone flashes no service. Down at the valley junction, the backup generator shack for the cell tower is completely underwater. Your battery radio crackles one grim county bulletin: bridges are washed out across three counties."
+    },
+    {
+      "id": 13,
+      "stamp_top": "APR 11, DAY 03",
+      "stamp_sub": "THE FLOATING HAZARDS",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Never wade into floodwater unless your life depends on it. Beneath that opaque muddy surface hide rusted fence wire, broken glass, raw sewage, agricultural fertilizer, and displaced water snakes looking for any dry porch beam."
+    },
+    {
+      "id": 14,
+      "stamp_top": "APR 11, 9:00 PM",
+      "stamp_sub": "NIGHT THREE  •  RISING DAMP",
+      "env": "quiet_night",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Even sitting dry upstairs, the damp air climbs straight through the floorboards. Every blanket feels clammy by midnight. At twelve degrees Celsius, wet air strips body heat twenty-five times faster than dry cold."
+    },
+    {
+      "id": 15,
+      "stamp_top": "APR 12, DAY 04",
+      "stamp_sub": "WATER EVERYWHERE, ZERO TO DRINK",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Day Four brings the cruellest irony of a flood: you are surrounded by ten million gallons of water, and your last clean jug just ran dry. One mouthful of raw floodwater delivers dysentery that will dehydrate you to death in seventy-two hours."
+    },
+    {
+      "id": 16,
+      "stamp_top": "APR 12, 11:30 AM",
+      "stamp_sub": "ROOF RAINWATER CATCHMENT",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "When cold spring squalls roll across the valley, you turn your roof gutter into a survival funnel. You wedge a clean plastic sheet beneath the eaves outside the upstairs window, channeling fresh sky rain straight into cooking pots—always discarding the first five minutes of roof grit."
+    },
+    {
+      "id": 17,
+      "stamp_top": "APR 13, DAY 05",
+      "stamp_sub": "SETTLING & FILTERING",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "pan_right",
+      "text": "When rain stops for three straight days and you have no choice but to pull water from the surface below, you never boil mud straight. You let a bucket settle overnight, siphon the clearer top layer through layered cotton shirts and crushed charcoal, and leave the toxic silt behind."
+    },
+    {
+      "id": 18,
+      "stamp_top": "APR 13, 6:15 PM",
+      "stamp_sub": "SAFE BOILING & VENTILATION",
+      "env": "indoor_fire",
+      "sfx": "fire_02",
+      "fx": "fire_glow",
+      "motion": "zoom_in",
+      "text": "Using a small metal camp stove set on a dry baking sheet right beside an open upstairs window, you bring filtered water to a full rolling boil for three full minutes—never sealing the room so carbon monoxide drifts cleanly outside."
+    },
+    {
+      "id": 19,
+      "stamp_top": "APR 14, DAY 06",
+      "stamp_sub": "THE BLEACH DROP RULE",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "To save precious camp fuel, you raid the upstairs laundry cabinet for one plain unscented bottle of household bleach—no fragrance, no soap. Exactly eight drops per clear gallon, stirred well and left standing thirty minutes, neutralizes biological pathogens."
+    },
+    {
+      "id": 20,
+      "stamp_top": "APR 15, DAY 07",
+      "stamp_sub": "THE HIDDEN TOILET TANK",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "Before touching another drop from outside, you lift the porcelain lid off the upstairs toilet reservoir—not the bowl, the clean upper tank behind it. As long as you never used chemical blue tablets, that hidden tank holds two gallons of fresh municipal drinking water."
+    },
+    {
+      "id": 21,
+      "stamp_top": "APR 16, DAY 08",
+      "stamp_sub": "IMPROVISED SANITATION",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "With sewer lines backed up underwater, flushing spreads sewage straight back upstairs. You line a five-gallon plastic bucket with heavy trash bags and wood shavings, keeping waste sealed tightly away from your sleeping room. Hygiene is half of flood survival."
+    },
+    {
+      "id": 22,
+      "stamp_top": "APR 17, DAY 09",
+      "stamp_sub": "TRENCH FOOT DANGER",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "On Day Nine, your feet feel numb, wrinkled, and pale white from stepping in damp socks during the roof repair. That is early trench foot—tissue damage from prolonged cold wetness. You strip off every wet sock immediately, elevate your bare feet, and dry them completely by the lantern."
+    },
+    {
+      "id": 23,
+      "stamp_top": "APR 18, DAY 10",
+      "stamp_sub": "CREEPING BLACK MOLD",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Within ten days, dark fuzzy colonies of black mold begin creeping up the damp drywall beside the stairwell. Breathing trapped fungal spores in a closed bedroom wrecks your lungs. You tie a damp cloth mask over your nose and hang plastic sheeting tightly over the stairway hatch."
+    },
+    {
+      "id": 24,
+      "stamp_top": "APR 19, DAY 11",
+      "stamp_sub": "A SINGLE SCRATCH CAN KILL",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "When you nick your forearm on a rusty gutter nail, you stop everything. In a stagnant flood zone without hospitals or antibiotics, one untreated scratch turns septic in forty-eight hours. You flush it thoroughly with boiled salt water and seal it clean."
+    },
+    {
+      "id": 25,
+      "stamp_top": "APR 20, DAY 12",
+      "stamp_sub": "FISHING FROM THE WINDOW",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "By Day Twelve, your six tin cans are down to two. You tie sewing thread to a broomstick and bend a safety pin into a tiny hook, dropping a scrap of canned meat out the second-floor window into the slow eddies along the barn eaves for trapped river carp."
+    },
+    {
+      "id": 26,
+      "stamp_top": "APR 21, DAY 13",
+      "stamp_sub": "THE SILENT ROOFTOP TRAP",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "Across the water, a neighbor's low single-story ranch house sits submerged right to the gutter line. Three wooden boards float loose from his eaves. Floodwater quietly undermines foundations long before a wall finally gives way."
+    },
+    {
+      "id": 27,
+      "stamp_top": "APR 22, DAY 14",
+      "stamp_sub": "CHECKING THE JOISTS",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Every morning you press your ear against the upstairs floorboards and inspect the hallway door frames. If a wooden door suddenly jams crooked in its frame, your foundation is shifting—and you move your emergency pack straight onto the roof deck."
+    },
+    {
+      "id": 28,
+      "stamp_top": "APR 23, DAY 15",
+      "stamp_sub": "THE BARN LOFT RESERVE",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "Forty yards across the still brown yard, the high upper hayloft door of your red barn stands completely dry above the waterline—holding fifty pounds of sealed dried beans, spare fuel canisters, and dry tarps. The question is how to cross without touching the water."
+    },
+    {
+      "id": 29,
+      "stamp_top": "APR 24, DAY 16",
+      "stamp_sub": "BUILDING THE DOOR RAFT",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "You unhinge a solid interior bedroom door and lash six tightly capped empty plastic water jugs underneath its four corners with braided rope. Trapped air provides sixty pounds of clean buoyancy—just enough to glide across slow backwater."
+    },
+    {
+      "id": 30,
+      "stamp_top": "APR 24, 3:10 PM",
+      "stamp_sub": "TETHERED CROSSING",
+      "env": "wind_light",
+      "sfx": "wind_02",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You never push off untethered. You knot your long hemp rope around the upstairs bedpost and pull hand-over-hand across the murky gap toward the barn loft, paddling carefully around half-submerged fence posts."
+    },
+    {
+      "id": 31,
+      "stamp_top": "APR 25, DAY 17",
+      "stamp_sub": "STAGNANT MOSQUITO SWARMS",
+      "env": "quiet_night",
+      "sfx": "horror_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "By Week Three, warm spring days turn the standing floodwater into a breeding soup. Thick clouds of mosquitoes swarm the window screens at dusk. You tape every torn screen corner shut and hang a sheer bedroom curtain around your bed to block insect-borne fever."
+    },
+    {
+      "id": 32,
+      "stamp_top": "APR 26, 1:40 AM",
+      "stamp_sub": "BOAT ENGINE IN THE DARK",
+      "env": "quiet_night",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At one-forty in the morning, the steady hum of a small outboard motor drifts across the dark water. Two shadowy silhouettes in a battered aluminum skiff shine a bright white spotlight slowly across every upstairs window along the flooded road."
+    },
+    {
+      "id": 33,
+      "stamp_top": "APR 26, 1:42 AM",
+      "stamp_sub": "BLACKOUT DISCIPLINE",
+      "env": "quiet_night",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "In a three-week disaster, you cannot tell rescuers from scavengers in the middle of the night. You click your lantern dead instantly and freeze low below the sill behind your dark blanket. The spotlight sweeps your empty dark panes—and the boat idles on down the valley."
+    },
+    {
+      "id": 34,
+      "stamp_top": "APR 28, DAY 20",
+      "stamp_sub": "SOLAR SIGNAL MIRROR",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "Daylight is when real rescue flies. Every clear morning you sit by the dormer window with a small bathroom hand mirror ready. A single controlled sun flash off glass can be spotted by a helicopter pilot ten miles away."
+    },
+    {
+      "id": 35,
+      "stamp_top": "MAY 02, DAY 24",
+      "stamp_sub": "THE SECOND SURGE",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Just when the waterline finally drops three feet, a late-April thunderstorm slams the upper watershed. Overnight, black churning water surges back up toward your second-story windowsills, rattling the wooden siding like thunder."
+    },
+    {
+      "id": 36,
+      "stamp_top": "MAY 03, DAY 25",
+      "stamp_sub": "HOLDING HIGH GROUND",
+      "env": "blizzard",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "You do not panic. Your dry go-bag is strapped to your chest, your crowbar sits beside the roof hatch, and your clean water jugs sit braced on the high dresser. When you build margin into your plan, even a second surge cannot break you."
+    },
+    {
+      "id": 37,
+      "stamp_top": "MAY 06, DAY 28",
+      "stamp_sub": "THE DRAINAGE BREAK",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "On Day Twenty-Eight, army engineers finally blast the debris logjam plugging the lower gorge. Slowly, foot by foot, the brown inland sea recedes across the prairie, revealing glistening mudflats and the drowned fence posts below."
+    },
+    {
+      "id": 38,
+      "stamp_top": "MAY 07, DAY 29",
+      "stamp_sub": "RESCUE BOAT ON THE HORIZON",
+      "env": "dawn_calm",
+      "sfx": "wind_02",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "The next morning, you flash your hand mirror three sharp times across the sunlit valley—and hear an airhorn blast back. An orange rescue flat-bottom boat cuts straight across the shallow water toward your porch."
+    },
+    {
+      "id": 39,
+      "stamp_top": "MAY 08, DAY 30",
+      "stamp_sub": "THE SILENT MUD LINE",
+      "env": "dawn_calm",
+      "sfx": "door_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "When you finally walk back down the swollen staircase onto the first floor, a straight brown mud line marks nine feet high across every wall. Nothing down here survived—except the person who climbed in time."
+    },
+    {
+      "id": 40,
+      "stamp_top": "MAY 08, 3:15 PM",
+      "stamp_sub": "POWER RESTORED",
+      "env": "dawn_calm",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "After line crews inspect the dry upper circuit and reset the valley substation, the upstairs bedroom bulb flickers twice and holds bright steady yellow. Thirty days of darkness are finally over."
+    },
+    {
+      "id": 41,
+      "stamp_top": "LOG COMPLETE",
+      "stamp_sub": "30 DAYS SURVIVED",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You survived thirty days trapped above black floodwater because you killed the breaker before climbing, never trapped yourself in an unvented attic, purified every drop you drank, and stayed dry and invisible until rescue arrived."
+    },
+    {
+      "id": 42,
+      "stamp_top": "NEXT TRANSMISSION",
+      "stamp_sub": "THE BUNKER LOG  •  EP. 04",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You survived minus forty. You survived plus fifty. You survived nine feet of black floodwater. Next time, a magnitude eight earthquake flattens the highway out of the city—and the aftershocks haven't stopped. Subscribe, and stay inside."
+    }
+  ]
+}
