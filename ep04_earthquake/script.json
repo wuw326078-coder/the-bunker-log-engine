@@ -1,0 +1,436 @@
+{
+  "title": "How You Would Survive 30 Days After a Magnitude 8.0 Earthquake Without Power",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-2%",
+  "pitch": "-2Hz",
+  "chapters": [
+    {"start_shot": 1,  "title": "6:43 PM: Eighty-Five Seconds of Violent Shaking"},
+    {"start_shot": 8,  "title": "Hour 1: The Gas Valve & First Deadly Aftershock"},
+    {"start_shot": 15, "title": "Day 2: The Collapsed Highway & Water Heater Secret"},
+    {"start_shot": 22, "title": "Day 7: Dust Lungs, Broken Glass & Tent Shelter"},
+    {"start_shot": 29, "title": "Day 14: The Midnight Fire Line & Supply Rationing"},
+    {"start_shot": 36, "title": "Day 22-30: Cleared Roads & Grid Restoration"}
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "stamp_top": "OCT 12, 6:43 PM",
+      "stamp_sub": "P-WAVE WARNING  •  3 SECONDS",
+      "env": "indoor_cold",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "It is six forty-three on an autumn evening. Three seconds before the floor moves, every mug on your wooden kitchen shelf begins to rattle in a low unnatural hum—the fast primary shockwave racing ahead of a magnitude eight rupture."
+    },
+    {
+      "id": 2,
+      "stamp_top": "OCT 12, 6:43 PM",
+      "stamp_sub": "MAGNITUDE 8.0  •  MAIN SHOCK",
+      "env": "blizzard",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Then the floor violently rips sideways. For eighty-five endless seconds, a massive tectonic slip rolls beneath the valley—shattering dishes, snapping oak joists, and buckling paved roads outside like dry cardboard."
+    },
+    {
+      "id": 3,
+      "stamp_top": "OCT 12, 6:44 PM",
+      "stamp_sub": "DO NOT RUN OUTSIDE",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Here is the instinct that kills most earthquake victims in the first ten seconds: bolting blindly through the front doorway. Falling brick chimneys, shattered window glass, and snapping overhead power lines turn every exterior doorway into a kill zone."
+    },
+    {
+      "id": 4,
+      "stamp_top": "OCT 12, 6:44 PM",
+      "stamp_sub": "DROP, COVER & HOLD",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Instead, you drop immediately onto your hands and knees, crawl beneath your heavy solid oak dining table, clamp one arm tightly around the wooden table leg, and shield the back of your neck as plaster rains down."
+    },
+    {
+      "id": 5,
+      "stamp_top": "OCT 12, 6:45 PM",
+      "stamp_sub": "THE SILENT GRID DROP",
+      "env": "quiet_night",
+      "sfx": "elec_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Just as the shaking finally slows to a sickening sway, three blinding blue-green transformer arcs flash across the dusk sky outside. Every lightbulb in your house snaps black. The regional transmission line just sheared clean off its towers."
+    },
+    {
+      "id": 6,
+      "stamp_top": "OCT 12, 6:47 PM",
+      "stamp_sub": "BOOTS & FLASHLIGHT FIRST",
+      "env": "quiet_night",
+      "sfx": "horror_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "You do not step one barefoot inch across the dark floor—broken plates, shards of windowpane, and splintered picture frames blanket every room. You reach beside your chair for thick leather work boots, leather gloves, and a battery headlamp—never lighting a match or candle."
+    },
+    {
+      "id": 7,
+      "stamp_top": "OCT 12, 6:49 PM",
+      "stamp_sub": "THE GAS SMELL TEST",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Why no open flame? Because inside a twisted house frame, ruptured natural gas pipes hiss quietly behind drywall. One careless lighter click or electrical spark turns a surviving house into a roaring fireball within seconds."
+    },
+    {
+      "id": 8,
+      "stamp_top": "OCT 12, 6:52 PM",
+      "stamp_sub": "MAIN GAS SHUTOFF",
+      "env": "wind_light",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Outside beside the foundation, you smell sharp rotten-egg mercaptan near the bent steel meter pipe. You fit a heavy crescent wrench over the rectangular shutoff valve and crank it a crisp quarter-turn perpendicular to the pipe—killing the gas supply cold."
+    },
+    {
+      "id": 9,
+      "stamp_top": "OCT 12, 6:55 PM",
+      "stamp_sub": "KILLING THE MAIN BREAKER",
+      "env": "indoor_cold",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Only after checking that no gas odor lingers indoors do you flip your main electrical breaker to off. If crews unexpectedly pulse power back onto damaged wall wiring next week, live shorted cables can ignite hidden insulation fires."
+    },
+    {
+      "id": 10,
+      "stamp_top": "OCT 12, 7:10 PM",
+      "stamp_sub": "THE X-CRACK INSPECTION",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "Before deciding whether it is safe to step back inside, you walk a slow wide circle around your house with your lantern. Hairline plaster cracks are cosmetic—but wide diagonal X-shaped cracks across masonry or a foundation shifted off its sill mean the structure can drop in the next aftershock."
+    },
+    {
+      "id": 11,
+      "stamp_top": "OCT 12, 7:28 PM",
+      "stamp_sub": "AFTERSHOCK MAGNITUDE 6.8",
+      "env": "blizzard",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Forty-five minutes later, a brutal magnitude six-point-eight aftershock slams through the dark valley. Half a mile down the road, a brick chimney that barely survived the main quake collapses straight through a neighbor's roof."
+    },
+    {
+      "id": 12,
+      "stamp_top": "OCT 12, 8:15 PM",
+      "stamp_sub": "NIGHT ONE IN THE OPEN",
+      "env": "quiet_night",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "The first night belongs outside, well clear of chimneys, power poles, and leaning trees. You pitch a simple tarp shelter on the open flat lawn beside your yard, wrapped in dry wool blankets while the earth groans beneath your sleeping pad every two hours."
+    },
+    {
+      "id": 13,
+      "stamp_top": "OCT 13, DAY 01 DAWN",
+      "stamp_sub": "THE FLATTENED HIGHWAY",
+      "env": "wind_light",
+      "sfx": "wind_02",
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "When dusty orange dawn rises over the valley, you walk to the ridge overlook and see why nobody is driving out. The concrete highway overpass into the city sits snapped clean in two—sixty feet of buckled asphalt tangled in torn rebar."
+    },
+    {
+      "id": 14,
+      "stamp_top": "OCT 13, 8:30 AM",
+      "stamp_sub": "DEAD TAPS & CELL SILENCE",
+      "env": "indoor_cold",
+      "sfx": "elec_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Back at the kitchen sink, turning the faucet produces only a dry metallic cough—underground municipal water mains sheared across every fault crossing. Your phone shows zero bars, and your crank radio reports three hundred miles of shattered rail and road."
+    },
+    {
+      "id": 15,
+      "stamp_top": "OCT 14, DAY 02",
+      "stamp_sub": "THE 40-GALLON SECRET",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "While panicked neighbors fight over empty grocery shelves, you already have forty gallons of clean sealed drinking water standing upright in your utility closet—your metal hot water heater tank."
+    },
+    {
+      "id": 16,
+      "stamp_top": "OCT 14, 10:15 AM",
+      "stamp_sub": "DRAINING THE TANK SAFELY",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "First you close the cold water intake valve above the tank so dirty backflow from broken street pipes never contaminates it. Then you crack an upstairs hot faucet to let air in, attach a clean hose to the bottom brass drain valve, and fill jug after jug of pure safe water."
+    },
+    {
+      "id": 17,
+      "stamp_top": "OCT 14, 1:00 PM",
+      "stamp_sub": "HOUSE CUTAWAY  •  SAFE ZONES",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "Look at your home in cross-section now. The brick chimney is cracked and off-limits, the kitchen shelves lie shattered, and the upstairs bedroom sits beneath a sagging ridge beam—leaving only the braced ground-floor porch and open lawn shelter completely safe from falling debris."
+    },
+    {
+      "id": 18,
+      "stamp_top": "OCT 15, DAY 03",
+      "stamp_sub": "THE 48-HOUR FREEZER RACE",
+      "env": "indoor_fire",
+      "sfx": "fire_02",
+      "fx": "fire_glow",
+      "motion": "zoom_in",
+      "text": "With no electricity, your refrigerator warms fast and your closed chest freezer holds safe cold for only forty-eight hours. You cook all perishable meats first outdoors on a small rocket camp stove, salting and preserving what you cannot eat before touching a single dry tin can."
+    },
+    {
+      "id": 19,
+      "stamp_top": "OCT 16, DAY 04",
+      "stamp_sub": "LIQUEFACTION MUD TRAPS",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Down near the dry river bottom, violent shaking turned sandy subsoil into instant quicksand—a phenomenon called liquefaction. Abandoned pickup trucks sit tilted waist-deep in hardened gray silt, blocking every gravel backroad out of the valley."
+    },
+    {
+      "id": 20,
+      "stamp_top": "OCT 17, DAY 05",
+      "stamp_sub": "THE TWIN-BUCKET SANITATION RULE",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "Never flush a toilet after a major quake—cracked underground sewer mains leak raw waste directly into surrounding soil and groundwater. You set up a strict twin-bucket outdoor system behind the shed, separating liquid and solid waste lined with heavy bags and dry ash."
+    },
+    {
+      "id": 21,
+      "stamp_top": "OCT 18, DAY 06",
+      "stamp_sub": "SECURING THE SECOND FLOOR",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "During a quiet morning lull, you make one fast, calculated salvage run inside wearing your hard helmet and boots—pulling out dry blankets, winter jackets, canned beans, rope, and first-aid supplies, keeping every heavy shelf cleared away from the escape door."
+    },
+    {
+      "id": 22,
+      "stamp_top": "OCT 19, DAY 07",
+      "stamp_sub": "SILICA DUST LUNGS",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "By Day Seven, dry autumn winds sweep thick gray clouds of pulverized concrete, drywall dust, and old fiberglass across the valley. Breathing fine concrete silica shreds lung tissue silently—so you wear a tight dust mask whenever stepping into the hazy wind."
+    },
+    {
+      "id": 23,
+      "stamp_top": "OCT 20, DAY 08",
+      "stamp_sub": "TREATING A DEEP GLASS CUT",
+      "env": "indoor_cold",
+      "sfx": null,
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Every hospital within fifty miles is running on triage tents with zero ambulances on broken roads. When jagged glass slices through a neighbor's jacket sleeve, you irrigate the wound cleanly with boiled water, pack sterile gauze under firm pressure, and never use dirty creek water."
+    },
+    {
+      "id": 24,
+      "stamp_top": "OCT 21, DAY 09",
+      "stamp_sub": "CONSERVING BATTERY LIFE",
+      "env": "quiet_night",
+      "sfx": "elec_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Information keeps you alive when highways are gone. You run your hand-crank weather radio for strictly five minutes at dawn and dusk to catch emergency engineering bulletins—then lay a small folding solar panel flat on the sunlit porch to top off your headlamp."
+    },
+    {
+      "id": 25,
+      "stamp_top": "OCT 22, DAY 10",
+      "stamp_sub": "STRENGTHENING THE LAWN CAMP",
+      "env": "wind_light",
+      "sfx": "wind_02",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "With sharp magnitude five aftershocks still rattling window glass every other night, sleeping under heavy beams stays too risky. You anchor a double-layered canvas A-frame tent firmly in the open yard, insulating the ground beneath your cot with dry cardboard and pine needles."
+    },
+    {
+      "id": 26,
+      "stamp_top": "OCT 23, DAY 11",
+      "stamp_sub": "THE SMOKING HORIZON",
+      "env": "blizzard",
+      "sfx": "horror_03",
+      "fx": "fire_glow",
+      "motion": "zoom_out",
+      "text": "Three miles east along the old industrial rail spur, ruptured chemical and fuel storage tanks send a tall greasy pillar of black smoke curling into the sky. With zero municipal water pressure left in street hydrants, post-quake fires burn completely unchecked."
+    },
+    {
+      "id": 27,
+      "stamp_top": "OCT 24, DAY 12",
+      "stamp_sub": "CLEARING THE FIREBREAK",
+      "env": "wind_light",
+      "sfx": "fire_02",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "If shifting winds carry embers across the dry autumn grass, no fire truck can cross the broken bridge to save you. You spend all afternoon raking dry brush, dead leaves, and stacked firewood thirty feet back from your house and camp, exposing bare protective dirt."
+    },
+    {
+      "id": 28,
+      "stamp_top": "OCT 25, DAY 13",
+      "stamp_sub": "THE SILENT BARTER TABLE",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "Cash ATMs are dead, credit card terminals are dark glass, and grocery stores sit empty. At the edge of the yard, two trusted neighbors down the road trade two jars of home-canned peaches and dry firewood for a spare box of dust masks and purified water."
+    },
+    {
+      "id": 29,
+      "stamp_top": "OCT 26, DAY 14",
+      "stamp_sub": "MIDNIGHT FLASHLIGHTS ON THE ROAD",
+      "env": "quiet_night",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At two-fifteen on Night Fourteen, three sharp white flashlight beams sweep slowly along the buckled asphalt road outside your fence, stopping beside every dark driveway where generators hum."
+    },
+    {
+      "id": 30,
+      "stamp_top": "OCT 26, 2:18 AM",
+      "stamp_sub": "LIGHT & NOISE DISCIPLINE",
+      "env": "quiet_night",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "A roaring gasoline generator is a lighthouse visible and audible for half a mile in a silent blackout. Because you cook only in daylight, burn smokeless dry twigs, and keep your camp completely dark after sunset, the footsteps pass right by your fence without pausing."
+    },
+    {
+      "id": 31,
+      "stamp_top": "OCT 28, DAY 16",
+      "stamp_sub": "GRAVITY STREAM FILTRATION",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "When your forty-gallon heater reserve finally drops below ten gallons, you hike carefully to the hillside spring above the fault line—carrying water back to run through a gravity cloth-and-charcoal pre-filter before boiling every drop for three rolling minutes."
+    },
+    {
+      "id": 32,
+      "stamp_top": "OCT 30, DAY 18",
+      "stamp_sub": "SHORING THE PORCH FRAME",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "Cold November rain is rolling in from the west. Before stepping back under solid shelter, you inspect the dry undamaged garage bay and wedge stout timber diagonal braces tight beneath the crossbeams—building a strong secondary frame that holds against aftershocks."
+    },
+    {
+      "id": 33,
+      "stamp_top": "NOV 01, DAY 20",
+      "stamp_sub": "THE 5.9 LATE AFTERSHOCK",
+      "env": "blizzard",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Twenty days after the main rupture, when most survivors drop their guard, a violent magnitude five-point-nine jolt shakes the entire valley at dawn. Your timber braces creak loudly—and hold rock-solid while loose tiles crash off rooftops down the road."
+    },
+    {
+      "id": 34,
+      "stamp_top": "NOV 02, DAY 21",
+      "stamp_sub": "CHALK STATUS MARKING",
+      "env": "wind_light",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "When National Guard search-and-rescue Humvees finally push a bulldozed gravel track over the ridge, you lay out bright orange cloth arrows and mark your front gate clearly with white chalk so crews know everyone inside is accounted for and safe."
+    },
+    {
+      "id": 35,
+      "stamp_top": "NOV 04, DAY 23",
+      "stamp_sub": "MOBILE WATER & RELIEF CONVOY",
+      "env": "dawn_calm",
+      "sfx": "wind_02",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "On Day Twenty-Three, heavy yellow excavators finish cutting a single-lane bypass around the collapsed concrete overpass. A convoy of white tanker trucks and utility pole flatbed trailers crawls slowly down into the battered valley."
+    },
+    {
+      "id": 36,
+      "stamp_top": "NOV 06, DAY 25",
+      "stamp_sub": "STRINGING TEMPORARY LINES",
+      "env": "dawn_calm",
+      "sfx": "elec_01",
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "For four straight days, utility linemen set temporary cedar poles beside the cracked highway shoulder, winching new braided aluminum transmission cables pole by pole back toward the valley substation."
+    },
+    {
+      "id": 37,
+      "stamp_top": "NOV 08, DAY 27",
+      "stamp_sub": "PROFESSIONAL GAS & WIRE CHECK",
+      "env": "dawn_calm",
+      "sfx": "door_02",
+      "fx": "none",
+      "motion": "pan_left",
+      "text": "One critical final rule: never turn your own main gas valve back on yourself. You wait calmly until a licensed utility technician pressure-tests every joint in your house and tags the meter cleared before relighting a single pilot flame."
+    },
+    {
+      "id": 38,
+      "stamp_top": "NOV 09, DAY 28",
+      "stamp_sub": "CLEAN WATER RETURNS",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_in",
+      "text": "When municipal pipe pressure finally sputters back through the kitchen tap, brown rust clouds the first two minutes—and you still obey the county boil-water order until clean lab tests clear the lines."
+    },
+    {
+      "id": 39,
+      "stamp_top": "NOV 10, DAY 29",
+      "stamp_sub": "THE LIGHTS HOLD STEADY",
+      "env": "dawn_calm",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "After an electrician clears your upper branch circuits, you flip the main breaker back to on. The hanging porch bulb flickers once and glows steady warm gold across the yard."
+    },
+    {
+      "id": 40,
+      "stamp_top": "NOV 11, DAY 30",
+      "stamp_sub": "QUIET VALLEY MORNING",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "zoom_out",
+      "text": "Thirty mornings after the earth tore open, the aftershocks finally fade to imperceptible tremors. Cracks still scar the asphalt road—but your house is standing, your lungs are clean, and your family never became a statistic."
+    },
+    {
+      "id": 41,
+      "stamp_top": "LOG COMPLETE",
+      "stamp_sub": "30 DAYS SURVIVED",
+      "env": "dawn_calm",
+      "sfx": null,
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You survived a magnitude eight earthquake without power because you stayed away from collapsing doorways, shut off the leaking gas line with a wrench, tapped forty clean gallons from your water heater, and outlasted twenty days of lethal aftershocks."
+    },
+    {
+      "id": 42,
+      "stamp_top": "NEXT TRANSMISSION",
+      "stamp_sub": "THE BUNKER LOG  •  EP. 05",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "none",
+      "motion": "pan_right",
+      "text": "You survived minus forty. You survived plus fifty. You survived nine feet of black floodwater and a magnitude eight quake. Next time, a massive solar storm fries every transformer on the continent—and the power is not coming back in thirty days. Subscribe, and stay ready."
+    }
+  ]
+}

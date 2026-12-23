@@ -12,6 +12,8 @@
 **Episode 2 Vertical Short (102s):** https://youtube.com/shorts/KljBCPU8UFo  
 **Episode 3 (Flooded Valley Dam Failure, 11:31) Live:** https://youtu.be/7ghxJCI2JlU  
 **Episode 3 Vertical Short (90.7s):** https://youtube.com/shorts/ZJeYASJh394  
+**Episode 4 (Magnitude 8.0 Earthquake Blackout, 11:31) Live:** https://youtu.be/SKP0l20UD4U  
+**Episode 4 Vertical Short (89.5s):** https://youtube.com/shorts/PGhRBdGXIaA  
 
 ## What V2 Delivers (1:1 Clean Flat-2D Survival Thriller Pipeline)
 End-to-end automated production engine (`v2_shelter_log/build_bunker_log_v2.py`) built for high-AVD YouTube long-form documentaries and >60s TikTok Creator Rewards vertical cuts:
