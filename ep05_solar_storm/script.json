@@ -1,0 +1,436 @@
+{
+  "title": "How You Would Survive 30 Days After a Solar Storm Wiped Out the Power Grid",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-2%",
+  "pitch": "-2Hz",
+  "chapters": [
+    {"start_shot": 1,  "title": "9:14 PM: The Emerald Sky & Continental Blackout"},
+    {"start_shot": 8,  "title": "Hour 1: Surge Protection, Cash & The Faraday Myth"},
+    {"start_shot": 15, "title": "Day 2: Silent Skies, Dead ATMs & The Freezer Countdown"},
+    {"start_shot": 22, "title": "Day 7: Empty Pumps, Neighborhood Barter & Solar Recovery"},
+    {"start_shot": 29, "title": "Day 14: Midnight Scavengers & The Hardened AM Signal"},
+    {"start_shot": 36, "title": "Day 22-30: Replacement Transformers & Grid Restart"}
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "stamp_top": "NOV 4, 9:14 PM",
+      "stamp_sub": "X45 CORONAL MASS EJECTION",
+      "env": "quiet_night",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "It is nine fourteen on a crisp November night. Far south of the Arctic Circle, curtains of blinding emerald and violent violet light suddenly rip across the sky above your quiet suburban street—the unmistakable signature of a Carrington-class X45 solar storm slamming into Earth's magnetic field."
+    },
+    {
+      "id": 2,
+      "stamp_top": "NOV 4, 9:15 PM",
+      "stamp_sub": "GEOMAGNETIC INDUCED CURRENT",
+      "env": "quiet_night",
+      "sfx": "elec_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "You do not hear an explosion at first. You hear a low metallic buzz rising out of the wall sockets and overhead power lines—millions of volts of geomagnetically induced direct current pouring straight down thousands of miles of copper transmission cable."
+    },
+    {
+      "id": 3,
+      "stamp_top": "NOV 4, 9:16 PM",
+      "stamp_sub": "SUBSTATION FAILURE",
+      "env": "blizzard",
+      "sfx": "elec_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Three miles away, the regional extra-high-voltage transformer melts through its copper windings in a blinding blue-violet arc. In less than four seconds, cascading breakers trip across an entire continent—and every streetlight, hospital tower, and farmhouse plunges into pitch darkness."
+    },
+    {
+      "id": 4,
+      "stamp_top": "NOV 4, 9:17 PM",
+      "stamp_sub": "NO SERVICE  •  NO GPS",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "You glance down at your smartphone. The battery is fine, the screen still lights up—but the cellular bars flatten to zero, Wi-Fi vanishes, and the GPS dot freezes dead in place. Without power or satellite timing sync, the internet just ceased to exist."
+    },
+    {
+      "id": 5,
+      "stamp_top": "NOV 4, 9:22 PM",
+      "stamp_sub": "THE DEADLY GAS STATION RUSH",
+      "env": "wind_light",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Here is the panicked mistake thousands of people make in the first twenty minutes: jumping into their cars to race for fuel and groceries. Every traffic light is black, electric fuel pumps cannot pull a single drop from underground tanks, and payment terminals are dead bricks."
+    },
+    {
+      "id": 6,
+      "stamp_top": "NOV 4, 9:28 PM",
+      "stamp_sub": "UNPLUG BEFORE WAVE TWO",
+      "env": "indoor_cold",
+      "sfx": "elec_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Instead of joining the gridlocked chaos outside, you grab a battery headlamp and move swiftly room to room. A major solar storm arrives in multiple geomagnetic waves over thirty-six hours—so you yank every charger, laptop, inverter, and appliance clean out of the wall before the second surge hits."
+    },
+    {
+      "id": 7,
+      "stamp_top": "NOV 4, 9:34 PM",
+      "stamp_sub": "KILLING THE MAIN BREAKER",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Next you walk straight to the hallway fuse box and snap the heavy main breaker firmly to off. Isolating your home wiring protects your indoor circuits from wild voltage spikes if neighboring substations arc or utilities attempt an emergency restart."
+    },
+    {
+      "id": 8,
+      "stamp_top": "NOV 4, 9:42 PM",
+      "stamp_sub": "THE FARADAY CAGE MYTH",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Now comes a classic survival myth: shoving spare radios into a kitchen microwave oven. Microwaves shield high-frequency waves, not massive low-frequency geomagnetic pulses—and a small handheld radio unplugged from the wall is rarely harmed by a solar storm anyway. Still, storing spare solar panels and radios inside a cardboard-lined steel trash can adds zero-cost surge peace of mind."
+    },
+    {
+      "id": 9,
+      "stamp_top": "NOV 4, 9:55 PM",
+      "stamp_sub": "THE 12-HOUR WATER CLOCK",
+      "env": "indoor_cold",
+      "sfx": "fire_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Because municipal water towers run on electric booster pumps, your kitchen tap only has twelve to twenty-four hours of gravity pressure left. You scrub the bathtub clean, drop in a heavy food-grade liner, and fill every pitcher, pot, and five-gallon jug before the pipes sigh dry."
+    },
+    {
+      "id": 10,
+      "stamp_top": "NOV 4, 10:15 PM",
+      "stamp_sub": "CASH IS SUDDENLY KING",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "With banking networks and credit card rails offline indefinitely, digital balances mean nothing until servers spin back up. You unlock your bedroom drawer, count out small-denomination paper bills—ones, fives, and twenties—and hide them split across two separate spots."
+    },
+    {
+      "id": 11,
+      "stamp_top": "NOV 4, 10:30 PM",
+      "stamp_sub": "SEALING THE COLD CHAIN",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You tape a crisp reminder strip across your refrigerator and chest freezer doors so nobody opens them out of habit. Kept shut tight, a full fridge holds safe cold for only four hours—while a packed chest freezer buys you forty-eight precious hours before thawing begins."
+    },
+    {
+      "id": 12,
+      "stamp_top": "NOV 4, 11:05 PM",
+      "stamp_sub": "HAND-CRANK STATIC",
+      "env": "quiet_night",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Sitting at your oak table by a dim LED lantern, you spin the handle of an analog hand-crank AM radio. High-altitude solar ionization scrambles shortwave bands into howling white static—but on a local AM frequency, a generator-backed announcer confirms every state grid in the region is down."
+    },
+    {
+      "id": 13,
+      "stamp_top": "NOV 5, 1:40 AM",
+      "stamp_sub": "AURORA PEAK OVER DARK VALLEY",
+      "env": "quiet_night",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "At one forty in the morning, you step onto the cold porch. With zero light pollution anywhere across the horizon, neon green curtains ripple overhead over silent black rooftops—stunningly beautiful, and utterly terrifying once you realize how many months custom transformers take to replace."
+    },
+    {
+      "id": 14,
+      "stamp_top": "NOV 5, 6:30 AM",
+      "stamp_sub": "DAY 1  •  THE SILENT SKY",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Dawn breaks clear and eerie. You look up across a bright blue November sky and notice what is missing: not a single white contrail, not one distant jet engine hum. Commercial aviation grounded overnight as high-latitude radio and satellite navigation went blind."
+    },
+    {
+      "id": 15,
+      "stamp_top": "NOV 6, 9:00 AM",
+      "stamp_sub": "DAY 2  •  FROZEN INTERSECTIONS",
+      "env": "wind_light",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Walking three blocks down to the main avenue, you see the modern world frozen in amber. Cars sit abandoned beside dark traffic signals, bank doors are chained shut with handwritten notices, and a small line outside the corner store argues loudly over exact cash change."
+    },
+    {
+      "id": 16,
+      "stamp_top": "NOV 6, 1:15 PM",
+      "stamp_sub": "COOKING THE FREEZER IN ORDER",
+      "env": "wind_light",
+      "sfx": "fire_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Back in your yard, you follow the strict blackout food order: eat refrigerated perishables first on Day One, cook thawing freezer meats on Day Two over an outdoor charcoal grill, and leave canned goods untouched until last. Never burn charcoal indoors—silent carbon monoxide kills fast."
+    },
+    {
+      "id": 17,
+      "stamp_top": "NOV 6, 4:30 PM",
+      "stamp_sub": "SALT & SMOKE PRESERVATION",
+      "env": "indoor_cold",
+      "sfx": "fire_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "With more thawing chicken and beef than you can eat in two days, you slice strips thin, rub them heavily with coarse sea salt, and slow-dry them over low outdoor wood smoke—turning forty-eight hours of rotting meat into two full weeks of shelf-stable jerky."
+    },
+    {
+      "id": 18,
+      "stamp_top": "NOV 7, 10:00 AM",
+      "stamp_sub": "DAY 3  •  TAPS RUN DRY",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "On Day Three, the kitchen faucet sputters twice and coughs dry air. Your filled bathtub liner, jugs, and forty-gallon water heater tank now hold over one hundred gallons—nearly a month of drinking and cooking reserves if you guard every single cup."
+    },
+    {
+      "id": 19,
+      "stamp_top": "NOV 8, 2:00 PM",
+      "stamp_sub": "DAY 4  •  PAPER MAPS RETURN",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Without Google Maps or cellular towers, your phone is just a glowing flashlight. You unroll a creased paper county road atlas across the table, marking nearby creeks, rural farm stands, and the county fairground emergency station in thick red pencil."
+    },
+    {
+      "id": 20,
+      "stamp_top": "NOV 9, 11:20 AM",
+      "stamp_sub": "DAY 5  •  RAINWATER & GRAVITY FILTER",
+      "env": "wind_light",
+      "sfx": "fire_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "When cold autumn rain rolls through on Day Five, you divert your clean roof gutter spout through a cotton cloth pre-filter into covered rain barrels. Every drop is poured through a stainless gravity ceramic filter and boiled one full minute before drinking."
+    },
+    {
+      "id": 21,
+      "stamp_top": "NOV 10, 5:45 PM",
+      "stamp_sub": "DAY 6  •  THE PHARMACY WALL",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "By Day Six, the hidden tragedy of a long grid collapse surfaces. Without refrigeration, pharmacies cannot keep insulin or temperature-sensitive drugs cold, and without electronic prescription servers, clinics revert to hand-written paper ledgers and strict triage."
+    },
+    {
+      "id": 22,
+      "stamp_top": "NOV 11, 9:30 AM",
+      "stamp_sub": "DAY 7  •  ZERO DIESEL DELIVERIES",
+      "env": "wind_light",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "One week in, regional grocery shelves sit completely stripped. Even diesel freight trucks sitting on the highway cannot refuel at depots whose underground pumps need grid electricity—proving that our just-in-time food supply is always just three days deep."
+    },
+    {
+      "id": 23,
+      "stamp_top": "NOV 12, 11:00 AM",
+      "stamp_sub": "DAY 8  •  DEPLOYING CLEAN SOLAR",
+      "env": "wind_light",
+      "sfx": "elec_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Now that the geomagnetic storm has fully cleared the upper atmosphere, you pull your folding portable solar panel and lithium power station out of the lined steel bin and angle them toward the low southern sun—bringing headlamps, AA chargers, and your radio back to one hundred percent."
+    },
+    {
+      "id": 24,
+      "stamp_top": "NOV 13, 3:15 PM",
+      "stamp_sub": "DAY 9  •  NEIGHBORHOOD BARTER TABLE",
+      "env": "wind_light",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "No lone wolf lasts thirty days effortlessly. On Day Nine, six trusted households on your cul-de-sac hold a quiet porch swap: you trade charged battery packs and surplus dry rice for two armloads of seasoned oak firewood and a jar of home-canned peaches."
+    },
+    {
+      "id": 25,
+      "stamp_top": "NOV 14, 1:40 PM",
+      "stamp_sub": "DAY 10  •  SANITATION DISCIPLINE",
+      "env": "wind_light",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "When sewer lift stations go silent, flush toilets quickly turn into a biohazard. You switch to a twin-bucket composting toilet lined with thick heavy-duty bags and pine sawdust—keeping waste sealed, odor-free, and strictly separated from drinking water zones."
+    },
+    {
+      "id": 26,
+      "stamp_top": "NOV 15, 7:10 PM",
+      "stamp_sub": "DAY 11  •  ONE WARM ROOM",
+      "env": "indoor_cold",
+      "sfx": "fire_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Nighttime frost creeps down toward freezing. Instead of trying to warm an entire dark house, you hang wool blankets across the living room archway, pitch an insulated dome tent right on the rug, and lock your body heat inside a compact sleep micro-climate."
+    },
+    {
+      "id": 27,
+      "stamp_top": "NOV 16, 4:00 PM",
+      "stamp_sub": "DAY 12  •  NUTRITION & SPROUT JARS",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Eating plain white rice and crackers for two weeks leaves you foggy and drained. On the sunny kitchen sill, you rinse dry lentils and mung beans in mesh-topped mason jars twice a day—harvesting crisp vitamin-rich fresh greens in just seventy-two hours without electricity."
+    },
+    {
+      "id": 28,
+      "stamp_top": "NOV 17, 8:20 PM",
+      "stamp_sub": "DAY 13  •  THE PAPER LOGBOOK",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "The hardest part of week two is not hunger—it is the deafening silence and endless rumors. Every evening by a single shaded lantern, you log water gallons left, food calories, battery percentage, and confirmed radio news in a spiral notebook to keep fear from overriding logic."
+    },
+    {
+      "id": 29,
+      "stamp_top": "NOV 18, 11:48 PM",
+      "stamp_sub": "DAY 14  •  MIDNIGHT HEADLIGHTS",
+      "env": "quiet_night",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Near midnight on Day Fourteen, the rumble of an old pickup rolls slowly down your pitch-black street. Twin flashlights sweep across dark front yards—desperate out-of-town scavengers hunting for running gas generators and glowing brightly lit windows."
+    },
+    {
+      "id": 30,
+      "stamp_top": "NOV 18, 11:51 PM",
+      "stamp_sub": "LIGHT & NOISE DISCIPLINE",
+      "env": "quiet_night",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "This is why blackout curtains and silent solar batteries beat a roaring gas generator every time. Your house leaks zero light, makes zero noise, and smells of zero cooking smoke after sundown. Two minutes later, the truck rolls right past your gate and disappears down the road."
+    },
+    {
+      "id": 31,
+      "stamp_top": "NOV 19, 8:15 AM",
+      "stamp_sub": "DAY 15  •  THE WHISTLE NETWORK",
+      "env": "wind_light",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "Next morning, the six families on your block agree on an analog watch system: paired two-hour dusk checks, hand-held FRS walkie-talkies on a private channel, and three sharp brass whistle blasts if anyone needs immediate help. Visible community deterrence ends opportunistic trouble fast."
+    },
+    {
+      "id": 32,
+      "stamp_top": "NOV 21, 1:05 PM",
+      "stamp_sub": "DAY 17  •  MANUAL RATIONING",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Past the halfway mark, you tighten intake to a steady sixteen hundred calories per day—warm oats in the morning, lentil-and-jerky stew at dusk, and extra electrolytes in boiled water. Pacing your pantry steadily keeps your strength sharp without panic-starving."
+    },
+    {
+      "id": 33,
+      "stamp_top": "NOV 22, 10:40 AM",
+      "stamp_sub": "DAY 18  •  BICYCLE COURIER RUN",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "With cars parked to hoard their last quarter-tank of gasoline, a simple steel mountain bike with rear panniers becomes the fastest machine in the county. You pedal four quiet miles to the fairground bulletin board to read typed official recovery updates pinned to plywood."
+    },
+    {
+      "id": 34,
+      "stamp_top": "NOV 24, 7:00 PM",
+      "stamp_sub": "DAY 20  •  THE HARDENED AM BROADCAST",
+      "env": "quiet_night",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "On Night Twenty, the crackle on your hand-crank radio suddenly clears into a crisp human voice from a hardened regional emergency transmitter two hundred miles away: reserve mobile transformers have arrived by heavy rail, and rolling micro-grid restoration starts sector by sector."
+    },
+    {
+      "id": 35,
+      "stamp_top": "NOV 25, 3:30 PM",
+      "stamp_sub": "DAY 21  •  WATER PLANT PRIORITY",
+      "env": "wind_light",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You learn the real order of national grid recovery: hospitals and water treatment plants first, fuel terminals and telecom towers second, and residential neighborhoods last. Knowing the sequence keeps you calm while impatience breaks less prepared towns."
+    },
+    {
+      "id": 36,
+      "stamp_top": "NOV 27, 11:15 AM",
+      "stamp_sub": "DAY 23  •  THE HEAVY CONVOY",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "On Day Twenty-Three, the ground trembles—not from a quake, but from a massive multi-axle heavy-haul flatbed crawling past the highway overpass carrying a gleaming new substation transformer escorted by utility bucket trucks."
+    },
+    {
+      "id": 37,
+      "stamp_top": "NOV 29, 2:00 PM",
+      "stamp_sub": "DAY 25  •  THE RECONNECT CHECKLIST",
+      "env": "indoor_cold",
+      "sfx": "elec_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Hearing linemen work two streets over, you resist flipping everything back on at once. You leave heavy motors and heaters unplugged, switch only a single hallway porch bulb on as an indicator, and wait for stable voltage before reconnecting appliances one by one."
+    },
+    {
+      "id": 38,
+      "stamp_top": "DEC 1, 9:45 AM",
+      "stamp_sub": "DAY 27  •  WATER PRESSURE RETURNS",
+      "env": "indoor_cold",
+      "sfx": "fire_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "First comes a deep groan inside the plumbing—then brown rusty water spits from the kitchen tap before clearing slowly. Because depressurized underground pipes can draw in groundwater bacteria, you keep boiling every drinking drop until the city lifts its official boil-water order."
+    },
+    {
+      "id": 39,
+      "stamp_top": "DEC 2, 6:18 PM",
+      "stamp_sub": "DAY 28  •  THE PORCH BULB GLOWS",
+      "env": "quiet_night",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "At six eighteen on Day Twenty-Eight, the single bare bulb on your front porch blinks twice—then locks into a steady, warm golden glow. Down the darkened street, cheers echo from porch to porch as the neighborhood micro-grid holds steady."
+    },
+    {
+      "id": 40,
+      "stamp_top": "DEC 3, 10:00 AM",
+      "stamp_sub": "DAY 29  •  CELL BARS & DIGITAL REBOOT",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "The next morning, two tiny signal bars flicker back onto your phone and a flood of delayed messages from family miles away chimes across the quiet room. Banking terminals and grocery deliveries will still take weeks to normalize—but the dark tunnel finally has daylight."
+    },
+    {
+      "id": 41,
+      "stamp_top": "DEC 4, 8:00 AM",
+      "stamp_sub": "DAY 30  •  SURVIVED THE BLACKOUT",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Thirty days after the sky turned emerald green, you sit on your wooden porch with a steaming mug of hot coffee and close your handwritten bunker log. You did not survive because you owned a bunker full of gadgets—you survived because you respected water, cash, silence, and sequence."
+    },
+    {
+      "id": 42,
+      "stamp_top": "NEXT EPISODE",
+      "stamp_sub": "THE VOLCANIC ASH FALLOUT",
+      "env": "quiet_night",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Subscribe to The Bunker Log and tell us in the comments which solar-storm backup you would pack first. Next episode: what happens when a supervolcano eruption buries your entire town under silent, glass-sharp volcanic ash for thirty dark days."
+    }
+  ]
+}
