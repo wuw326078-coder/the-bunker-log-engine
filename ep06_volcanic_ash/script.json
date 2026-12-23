@@ -1,0 +1,436 @@
+{
+  "title": "How You Would Survive 30 Days Under Volcanic Ash",
+  "voice": "en-US-ChristopherNeural",
+  "rate": "-2%",
+  "pitch": "-2Hz",
+  "chapters": [
+    {"start_shot": 1,  "title": "11:42 AM: When Noon Turns Pitch Black"},
+    {"start_shot": 8,  "title": "Hour 1: Microscopic Glass & Sealing the House"},
+    {"start_shot": 15, "title": "Day 2: The Silent Engines & Roof Load Math"},
+    {"start_shot": 22, "title": "Day 7: Ash-Clogged Water & Indoor Air Discipline"},
+    {"start_shot": 29, "title": "Day 15: Rain Turns Gray Powder Into Wet Concrete"},
+    {"start_shot": 36, "title": "Day 23-30: The Amber Horizon & First Clean Breath"}
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "stamp_top": "OCT 12, 11:42 AM",
+      "stamp_sub": "SUPERERUPTION ASH PLUME",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "It is eleven forty-two on a clear Tuesday morning when the western horizon turns the color of bruised iron. Three hundred miles away, a caldera has just blown a twenty-mile column of pulverized rock into the stratosphere—and a wall of silent darkness is racing toward your town at sixty miles an hour."
+    },
+    {
+      "id": 2,
+      "stamp_top": "OCT 12, 11:51 AM",
+      "stamp_sub": "NOON TURNS TO MIDNIGHT",
+      "env": "wind_light",
+      "sfx": "horror_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Within nine minutes, streetlights flicker on at midday. Birds drop straight out of the sky into bushes and stop singing. The air smells sharply of burnt matches and wet sulfur—and then the first fine gray grains begin ticking softly against your porch roof like dry sand."
+    },
+    {
+      "id": 3,
+      "stamp_top": "OCT 12, 11:54 AM",
+      "stamp_sub": "NOT FIREPLACE ASH",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Here is the lethal misconception that kills people in the first hour: volcanic ash is not soft wood ash from a campfire. Under a microscope, every single grain is a razor-sharp shard of shattered silica glass—heavy, abrasive, electrically charged, and capable of shredding human lung tissue."
+    },
+    {
+      "id": 4,
+      "stamp_top": "OCT 12, 11:58 AM",
+      "stamp_sub": "THE HIGHWAY ENGINE TRAP",
+      "env": "blizzard",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Half the neighborhood panics and throws suitcases into their trunks to outrun the cloud. Two miles down the highway, fine silica glass packs solid inside air filters, scratches windshields into opaque milk glass under dry wipers, and chokes hundreds of engines dead in bumper-to-bumper blackness."
+    },
+    {
+      "id": 5,
+      "stamp_top": "OCT 12, 12:04 PM",
+      "stamp_sub": "SHELTER IN PLACE",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "You do not get in the car. You pull the heavy front door shut, throw the deadbolt, and race straight for the hallway thermostat. Your first survival deadline is measured in minutes: you must stop the house from inhaling the outside air before fine ash coats every room."
+    },
+    {
+      "id": 6,
+      "stamp_top": "OCT 12, 12:07 PM",
+      "stamp_sub": "KILL ALL AIR INTAKES",
+      "env": "indoor_cold",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "You switch the furnace, central air conditioning, bathroom exhaust fans, and clothes dryer completely off. Any running intake fan creates negative pressure inside the house, actively sucking microscopic volcanic glass through every electrical outlet, chimney flue, and loose window frame."
+    },
+    {
+      "id": 7,
+      "stamp_top": "OCT 12, 12:14 PM",
+      "stamp_sub": "CLOSING THE CHIMNEY DAMPER",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Next you crouch at the fireplace, slam the metal flue damper locked shut, and tape a heavy plastic trash bag tight across the brick opening. Even a quarter-inch chimney gap lets heavy gray dust drift steadily down into your living room all night long."
+    },
+    {
+      "id": 8,
+      "stamp_top": "OCT 12, 12:25 PM",
+      "stamp_sub": "WET TOWELS & TAPE SEALS",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "pan_left",
+      "text": "Working quickly with painter's tape and soaked bath towels, you seal every exterior door threshold and window seam. Dry cloth lets micron-sized glass pass straight through; damp cotton traps airborne ash particles on contact before they can drift into your sleeping quarters."
+    },
+    {
+      "id": 9,
+      "stamp_top": "OCT 12, 12:40 PM",
+      "stamp_sub": "THE WATER WINDOW CLOSES",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Before municipal filtration plants clog with suspended silica, you sprint to the bathroom and scrub the bathtub clean. You fill the tub, every stockpot, every empty bottle, and both sinks with clear tap water—locking away eighty gallons of clean drinking reserves while the pressure still holds."
+    },
+    {
+      "id": 10,
+      "stamp_top": "OCT 12, 1:15 PM",
+      "stamp_sub": "GRID ARC-OVER BLACKOUT",
+      "env": "blizzard",
+      "sfx": "elec_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Outside, sticky damp volcanic ash coats ceramic high-voltage insulators along the power transmission towers. Volcanic ash is packed with dissolved salts and conductive minerals. With three dull blue flashes through the gray fog, short circuits cascade across the county—and your lights die for good."
+    },
+    {
+      "id": 11,
+      "stamp_top": "OCT 12, 2:10 PM",
+      "stamp_sub": "COVERING ELECTRONICS",
+      "env": "indoor_cold",
+      "sfx": "elec_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "By lantern light, you unplug your laptop, power bank, and shortwave radio and slip them inside zipped plastic bags. Fine conductive ash sneaks through cooling vents and bridges circuit boards like iron filings, frying electronics days after the grid already went down."
+    },
+    {
+      "id": 12,
+      "stamp_top": "OCT 12, 3:30 PM",
+      "stamp_sub": "THE CLEAN-ROOM ZONE",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "lamp_glow",
+      "motion": "pan_right",
+      "text": "You pick one interior bedroom with only a single small window to serve as your clean room. You hang a damp bedsheet over the doorway as a makeshift airlock, and place a plastic tub by the back entry where any ash-dusted boots or jackets must stay permanently."
+    },
+    {
+      "id": 13,
+      "stamp_top": "OCT 12, 6:00 PM",
+      "stamp_sub": "ASH LIGHTNING OVERHEAD",
+      "env": "quiet_night",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Even though sunset is still an hour away, outside is absolute obsidian darkness—lit only by jagged cracks of orange volcanic lightning snapping inside the dense ash plume overhead. Every static flash reveals an inch of pale gray silt blanketing cars, fences, and dead lawns."
+    },
+    {
+      "id": 14,
+      "stamp_top": "OCT 12, 10:00 PM",
+      "stamp_sub": "NIGHT ONE SILENCE",
+      "env": "quiet_night",
+      "sfx": "wind_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "That first night brings an eerie acoustic shift. Volcanic ash absorbs sound even better than fresh snow. No traffic hums, no sirens wail, no planes cross the sky—only the faint steady hiss of falling rock dust sliding down the eaves."
+    },
+    {
+      "id": 15,
+      "stamp_top": "DAY 2, 9:00 AM",
+      "stamp_sub": "SUNRISE NEVER COMES",
+      "env": "indoor_cold",
+      "sfx": "horror_01",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "On Day Two, your watch reads nine in the morning, yet the bedroom window shows only a dim bruised-gray twilight. Solar panels on your neighbor's roof sit buried under three inches of opaque powder, producing zero watts when they are needed most."
+    },
+    {
+      "id": 16,
+      "stamp_top": "DAY 2, 11:30 AM",
+      "stamp_sub": "PROPER LUNG & EYE GEAR",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Before you dare crack the back door to inspect the house, you gear up like a hazmat technician: an N95 respirator pinched tight over your nose bridge, sealed swim goggles instead of open glasses, long sleeves taped at the wrists, and your olive hat pulled low."
+    },
+    {
+      "id": 17,
+      "stamp_top": "DAY 2, 12:15 PM",
+      "stamp_sub": "DEAD ENGINES EVERYWHERE",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "Stepping onto the porch feels like walking onto the moon. Three cars sit abandoned crookedly along your curb, hoods propped open, air filter boxes packed solid with gray grit. Anyone who tries to crank a generator outside without an improvised pre-filter box ruins the piston rings in two hours."
+    },
+    {
+      "id": 18,
+      "stamp_top": "DAY 3, 2:00 PM",
+      "stamp_sub": "THE TAP RUNS GRAY",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "By Day Three, the kitchen faucet sputters, coughs a ribbon of cloudy metallic water, and drops to a trickle. Municipal intake screens are choked solid with volcanic silt. Your decision on Hour One to fill the bathtub and water heater reserve just saved your life."
+    },
+    {
+      "id": 19,
+      "stamp_top": "DAY 4, 10:00 AM",
+      "stamp_sub": "THE ROOF LOAD FORMULA",
+      "env": "blizzard",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Then you notice a sharper threat overhead. Dry volcanic ash weighs nearly six times as much as fluffy winter snow. Four inches of dry ash already presses down on your wooden roof trusses with the weight of three parked pickup trucks—and the sky is still falling."
+    },
+    {
+      "id": 20,
+      "stamp_top": "DAY 4, 3:00 PM",
+      "stamp_sub": "CLEARING THE ROOF SAFELY",
+      "env": "blizzard",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "Climbing onto a pitched roof coated in ball-bearing silica grit is how panicked homeowners shatter their spines. Instead, you lash a plastic push-broom to two extension poles from ground level and gently pull heavy ash off the lower eaves and porch awning before it piles deeper."
+    },
+    {
+      "id": 21,
+      "stamp_top": "DAY 5, 5:30 PM",
+      "stamp_sub": "THE DECONTAMINATION ROUTINE",
+      "env": "indoor_cold",
+      "sfx": "door_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Every time you step back inside, you follow strict decontamination discipline. You brush off outside, drop boots and jacket into the mudroom bin, wipe exposed skin with a damp rag before ever pulling off your mask, and never use a household vacuum—its exhaust blasts ultra-fine glass straight back into the air."
+    },
+    {
+      "id": 22,
+      "stamp_top": "DAY 6, 8:00 AM",
+      "stamp_sub": "THE AM EMERGENCY BROADCAST",
+      "env": "indoor_cold",
+      "sfx": "elec_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "On Day Six, you pull your sealed battery AM radio from its plastic bag and extend the antenna near the window. Through crackling static, a regional emergency station reports ash depth reaching six inches across four states, airports grounded indefinitely, and freight rails buried at every switch."
+    },
+    {
+      "id": 23,
+      "stamp_top": "DAY 7, 1:00 PM",
+      "stamp_sub": "NO WATER, NO FLUSHING",
+      "env": "indoor_cold",
+      "sfx": "door_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "With municipal sewers overwhelmed by homeowners hosing ash down storm drains, your toilets stop draining cleanly. You switch immediately to a lined five-gallon twin-bucket sanitation setup in the garage, keeping clean bathtub water strictly reserved for drinking and cooking."
+    },
+    {
+      "id": 24,
+      "stamp_top": "DAY 8, 4:00 PM",
+      "stamp_sub": "FILTERING ASH-TAINTED WATER",
+      "env": "indoor_cold",
+      "sfx": "fire_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Never try to pour cloudy rainwater directly through a camping microfilter—microscopic volcanic glass plugs ceramic pores solid in sixty seconds. Instead, you let captured water settle untouched in clear jars for twenty-four hours, decant the clear top layer through folded coffee filters, and then boil it hard."
+    },
+    {
+      "id": 25,
+      "stamp_top": "DAY 9, 11:00 AM",
+      "stamp_sub": "COOKING WITHOUT SMOKE",
+      "env": "indoor_cold",
+      "sfx": "fire_02",
+      "fx": "lamp_glow",
+      "motion": "pan_right",
+      "text": "Inside a taped-shut house, carbon monoxide kills faster than ash. You never fire charcoal or propane stoves in a sealed bedroom. Instead, you cook quick one-pot rice and canned beans beside a slightly cracked mudroom window draped with a wet sheet, keeping a battery CO alarm right beside the burner."
+    },
+    {
+      "id": 26,
+      "stamp_top": "DAY 10, 2:30 PM",
+      "stamp_sub": "THE NEIGHBOR WHO DIDN'T MASK",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "On Day Ten, a sharp knock echoes at your back door. Your neighbor from down the block stands coughing wet, ragged breaths, eyes swollen crimson red. He spent two afternoons sweeping his driveway bare-faced with a garden hose—and now tiny shards of volcanic glass are embedded deep in his bronchi."
+    },
+    {
+      "id": 27,
+      "stamp_top": "DAY 10, 3:00 PM",
+      "stamp_sub": "SALINE FLUSH & BARTER",
+      "env": "indoor_cold",
+      "sfx": "horror_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "You hand him two sealed N95 masks, a clean bottle of sterile saline to flush his eyes without rubbing scratched corneas, and three cans of soup. In return, he leaves half a box of heavy contractor trash bags and a fresh pack of D-cell batteries—the new currency of a buried town."
+    },
+    {
+      "id": 28,
+      "stamp_top": "DAY 12, 7:00 PM",
+      "stamp_sub": "CONSERVING EVERY BATTERY",
+      "env": "quiet_night",
+      "sfx": "horror_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "By Day Twelve, the endless twilight grinds down everyone's nerves. You enforce strict light discipline: zero candles near dusty drapes, one dim LED lantern after dark, and ten minutes of AM radio news only on the top of the hour so your battery reserve stretches past a month."
+    },
+    {
+      "id": 29,
+      "stamp_top": "DAY 15, 6:10 AM",
+      "stamp_sub": "THE DEADLY RAIN ARRIVES",
+      "env": "blizzard",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Then on Day Fifteen comes the moment every volcanologist dreads: a cold autumn rainfront rolls directly over the ash-buried valley. Water does not wash volcanic ash away. Wet ash absorbs rainwater like a sponge, instantly doubling in weight and setting into acidic gray slurry as heavy as wet concrete."
+    },
+    {
+      "id": 30,
+      "stamp_top": "DAY 15, 7:45 AM",
+      "stamp_sub": "THE GROANING RAFTERS",
+      "env": "blizzard",
+      "sfx": "horror_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_out",
+      "text": "Half a mile away, the flat roof of the local grocery store caves in with a thunderous crack that shakes your windowpanes. Across town, aluminum carports and un-cleared porch overhangs buckle under tons of waterlogged silt. Because you raked your eaves dry on Day Four, your rafters groan—but hold."
+    },
+    {
+      "id": 31,
+      "stamp_top": "DAY 16, 1:00 PM",
+      "stamp_sub": "LAHAR MUDFLOWS IN THE GULLIES",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "Down by the creek bed, rain-soaked ash surges downhill as dense gray lahars—fast-moving rivers of volcanic mud that bury culverts, snap wooden footbridges, and choke storm drains into solid rock plugs. You stay strictly on high ground and never wade into murky runoff."
+    },
+    {
+      "id": 32,
+      "stamp_top": "DAY 18, 11:20 PM",
+      "stamp_sub": "FOOTSTEPS IN THE GRAY FOG",
+      "env": "quiet_night",
+      "sfx": "door_03",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "At eleven twenty on Day Eighteen, two dim flashlight beams sweep across your front curtains. Desperate looters who ran out of clean water are testing unlocked garages down the silent street. Because your windows stay blacked out and your mudroom door is wedged tight, they crunch past into the fog."
+    },
+    {
+      "id": 33,
+      "stamp_top": "DAY 20, 10:00 AM",
+      "stamp_sub": "THE FALL STOPS — RESUSPENSION BEGINS",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "cold_vignette",
+      "motion": "pan_right",
+      "text": "On Day Twenty, the sky finally stops dropping fresh ash—yet the danger is far from over. The moment afternoon gusts pick up, dry surface silt whips back into blinding choking clouds. Survivors call this the second wave: resuspended ash that lingers for months whenever wind or tires disturb it."
+    },
+    {
+      "id": 34,
+      "stamp_top": "DAY 21, 1:30 PM",
+      "stamp_sub": "BAGGING ASH THE RIGHT WAY",
+      "env": "wind_light",
+      "sfx": "door_02",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "You step outside in full mask and goggles to begin careful cleanup around your doorway and solar panels. You mist a light spray of gray water over dry silt before shoveling so it cannot billow back into your face, and bag it only half-full—because a full contractor bag of ash weighs eighty pounds."
+    },
+    {
+      "id": 35,
+      "stamp_top": "DAY 22, 3:00 PM",
+      "stamp_sub": "SOLAR POWER RETURNS",
+      "env": "wind_light",
+      "sfx": "elec_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Using a soft wet cloth rather than a dry brush—which would permanently scratch the glass—you gently rinse your portable folding solar panel and set it toward the pale southern haze. For the first time in three weeks, the battery charging indicator flickers green."
+    },
+    {
+      "id": 36,
+      "stamp_top": "DAY 24, 9:30 AM",
+      "stamp_sub": "THE AMBER HORIZON",
+      "env": "wind_light",
+      "sfx": "horror_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "On Day Twenty-Four, the pale gray ceiling finally thins into a surreal, glowing amber sky. Fine stratospheric sulfur droplets scatter the morning light into an eerie blood-orange sunrise—and temperatures sit fifteen degrees colder than normal autumn as the volcanic veil reflects sunlight back into space."
+    },
+    {
+      "id": 37,
+      "stamp_top": "DAY 26, 2:00 PM",
+      "stamp_sub": "NATIONAL GUARD WATER CONVOY",
+      "env": "wind_light",
+      "sfx": "door_01",
+      "fx": "cold_vignette",
+      "motion": "pan_left",
+      "text": "Two days later, heavy diesel military trucks fitted with oversized snorkel filters grind slowly down the main road behind road graders scraping compacted gray drifts off the asphalt. A potable water tanker opens its brass manifold at the school parking lot—and neighbors line up silently with jugs and masks."
+    },
+    {
+      "id": 38,
+      "stamp_top": "DAY 27, 4:00 PM",
+      "stamp_sub": "CHECKING THE CAR BEFORE CRANKING",
+      "env": "indoor_cold",
+      "sfx": "door_02",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Even with the main avenue plowed, you resist the urge to turn your ignition key immediately. First you pop the hood, pull and tap out the air filter, replace the oil and filter, and rinse ash off the windshield with buckets of water before ever letting rubber wiper blades touch the glass."
+    },
+    {
+      "id": 39,
+      "stamp_top": "DAY 28, 11:00 AM",
+      "stamp_sub": "SUBSTATIONS WASHED & ENERGIZED",
+      "env": "indoor_cold",
+      "sfx": "elec_03",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "Utility crews spend a week pressure-washing mineralized ash off high-voltage substation insulators with deionized water. On Day Twenty-Eight, your kitchen fridge shudders back to life, hallway lights blaze warm yellow, and the municipal water plant issues a boil-water notice as pressure crawls back."
+    },
+    {
+      "id": 40,
+      "stamp_top": "DAY 29, 5:00 PM",
+      "stamp_sub": "THE THREE RULES THAT SAVED YOU",
+      "env": "indoor_cold",
+      "sfx": "fire_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_in",
+      "text": "Looking back over a buried month, three quiet decisions separated survivors from casualties: killing every air intake in the first ten minutes, filling eighty gallons of clean water before the pipes choked, and clearing dry ash off your roof before the rain turned it into concrete."
+    },
+    {
+      "id": 41,
+      "stamp_top": "DAY 30, 8:00 AM",
+      "stamp_sub": "FIRST CLEAR MORNING",
+      "env": "wind_light",
+      "sfx": "wind_01",
+      "fx": "lamp_glow",
+      "motion": "zoom_out",
+      "text": "On Day Thirty, you peel the damp towels off the front door, step onto the swept wooden porch, and watch crisp golden sunlight break cleanly over gray-dusted pines. The ground will stay scarred for years—but your lungs are clear, your roof still stands, and you made it through."
+    },
+    {
+      "id": 42,
+      "stamp_top": "NEXT LOG  •  THE BUNKER LOG",
+      "stamp_sub": "WHAT IF THE WATER STOPS FLOWING?",
+      "env": "quiet_night",
+      "sfx": "horror_04",
+      "fx": "cold_vignette",
+      "motion": "zoom_in",
+      "text": "Every disaster exposes the hidden fragility of modern comfort. Subscribe to The Bunker Log and drop a comment below: how many sealed N95 masks and gallons of drinking water do you actually have inside your home right now? We will see you in the next survival log."
+    }
+  ]
+}
